@@ -1,0 +1,264 @@
+
+/* =========================================
+   AI CAREER NAVIGATOR — GLOBAL THEME
+   Light background + Navy + Blue + Violet
+========================================= */
+
+/* ---------- Main application ---------- */
+
+.stApp {
+    background:
+        radial-gradient(
+            circle at 90% 5%,
+            rgba(111, 132, 255, 0.10),
+            transparent 28%
+        ),
+        #eef2f9;
+    color: #202b43;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    max-width: 1220px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* ---------- Sidebar ---------- */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #101a35 0%, #17264a 100%);
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #e8edff;
+}
+
+section[data-testid="stSidebar"] a {
+    color: #dce5ff !important;
+}
+
+/* ---------- Typography ---------- */
+
+h1, h2, h3, h4 {
+    color: #172440 !important;
+    font-weight: 700;
+}
+
+p, label, .stMarkdown {
+    color: #56627a;
+}
+
+small {
+    color: #68748c;
+}
+
+/* ---------- Buttons ---------- */
+
+.stButton > button,
+.stLinkButton > a {
+    background: linear-gradient(105deg, #4268e8, #7658e8);
+    color: #ffffff !important;
+    border: none;
+    border-radius: 10px;
+    padding: 0.65rem 1.3rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover,
+.stLinkButton > a:hover {
+    color: #ffffff !important;
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(77, 94, 210, 0.22);
+}
+
+/* ---------- Input fields ---------- */
+
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"],
+.stMultiSelect div[data-baseweb="select"] {
+    background-color: #ffffff;
+    color: #25324b;
+    border-radius: 9px;
+}
+
+.stTextInput label,
+.stNumberInput label,
+.stTextArea label,
+.stSelectbox label,
+.stMultiSelect label,
+.stRadio label,
+.stCheckbox label {
+    color: #34415b !important;
+    font-weight: 500;
+}
+
+/* ---------- Hero section ---------- */
+
+.hero {
+    padding: 65px 48px;
+    border-radius: 24px;
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(150, 128, 255, 0.24),
+            transparent 32%
+        ),
+        linear-gradient(115deg, #17264c, #293c78 58%, #453b86);
+    border: 1px solid rgba(143, 158, 255, 0.28);
+    margin: 15px 0 35px 0;
+    box-shadow: 0 15px 35px rgba(31, 47, 92, 0.15);
+}
+
+.hero-tag {
+    display: inline-block;
+    color: #dcd7ff;
+    background: rgba(168, 151, 255, 0.15);
+    border: 1px solid rgba(194, 181, 255, 0.28);
+    border-radius: 30px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.15;
+    margin: 22px 0 15px;
+    color: #ffffff !important;
+}
+
+.hero h1 span {
+    color: #bcb0ff;
+}
+
+.hero p {
+    color: #e0e5ff;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+/* ---------- Homepage feature cards ---------- */
+
+.feature-card {
+    box-sizing: border-box;
+    min-height: 220px;
+    height: auto;
+    width: 100%;
+    padding: 25px;
+    border-radius: 17px;
+    background: #ffffff;
+    border: 1px solid #e1e7f2;
+    box-shadow: 0 5px 18px rgba(36, 54, 91, 0.06);
+    transition: all 0.2s ease;
+    overflow-wrap: anywhere;
+}
+
+.feature-card:hover {
+    border-color: #a9b8f5;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(52, 75, 145, 0.10);
+}
+
+.feature-icon {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+    color: #1d2b49 !important;
+}
+
+.feature-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #66728a;
+    margin-bottom: 0;
+}
+
+/* ---------- How it works cards ---------- */
+
+.step-card {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 170px;
+    height: auto;
+    padding: 23px;
+    border-radius: 15px;
+    background: #ffffff;
+    border: 1px solid #e1e7f2;
+    box-shadow: 0 5px 16px rgba(36, 54, 91, 0.05);
+    overflow-wrap: anywhere;
+}
+
+.step-card h3 {
+    font-size: 18px;
+    line-height: 1.4;
+    color: #263657 !important;
+}
+
+.step-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #66728a;
+}
+
+/* ---------- General containers and expanders ---------- */
+
+div[data-testid="stExpander"] {
+    background: #ffffff;
+    border: 1px solid #e0e6f1;
+    border-radius: 12px;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 14px;
+}
+
+/* ---------- Progress bars ---------- */
+
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #4268e8, #8060eb);
+}
+
+/* ---------- Dividers ---------- */
+
+hr {
+    border-color: #dce3ef;
+}
+
+/* ---------- Responsive layout ---------- */
+
+@media (max-width: 700px) {
+    .block-container {
+        padding-top: 1rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .hero {
+        padding: 38px 24px;
+        border-radius: 18px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .feature-card {
+        min-height: auto;
+    }
+}

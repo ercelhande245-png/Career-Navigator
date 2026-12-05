@@ -1,0 +1,4011 @@
+[
+    {
+        "career_id": "C001",
+        "career_name": "Software Developer",
+        "category": "Technology",
+        "description": "Designs, develops and maintains software applications and websites.",
+        "interests": [
+            "Computers/Technology",
+            "Engineering/Construction",
+            "AI/ML"
+        ],
+        "required_skills": [
+            "Python",
+            "Java",
+            "Problem Solving",
+            "Logical Thinking",
+            "Creativity",
+            "Teamwork"
+        ],
+        "education_paths": [
+            "BCA",
+            "BSc",
+            "BE",
+            "BTech",
+            "BSc AIML"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Programming fundamentals",
+            "Data structures",
+            "Web development",
+            "Software projects"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "6–15",
+            "experienced": "15–30+",
+            "note": "Indicative annual salary ranges; actual offers vary."
+        },
+        "education_duration": {
+            "BCA": "3 years (some institutions offer 4-year programmes)",
+            "BSc": "3–4 years, depending on programme",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "BSc AIML": "3–4 years, depending on programme"
+        },
+        "additional_learning_time": "6–12 months for programming foundations and portfolio projects; longer for advanced specialisation.",
+        "demand_level": "High",
+        "demand_note": "Software development is used across technology, finance, healthcare, retail and many other sectors. Demand varies by specialisation and hiring conditions.",
+        "job_responsibilities": [
+            "Write and maintain code",
+            "Develop application features",
+            "Test and debug software",
+            "Work with developers and designers",
+            "Improve application performance"
+        ],
+        "career_progression": [
+            "Junior Developer",
+            "Software Developer",
+            "Senior Developer",
+            "Technical Lead",
+            "Software Architect or Engineering Manager"
+        ],
+        "certifications": [
+            "Microsoft Certified: Azure Fundamentals",
+            "AWS Certified Cloud Practitioner",
+            "Relevant programming and development courses"
+        ],
+        "practical_projects": [
+            "Build a personal portfolio website",
+            "Create a task management application",
+            "Develop a student record management system"
+        ],
+        "practical_experience": [
+            "Build projects and publish them in a portfolio",
+            "Contribute to beginner-friendly open-source projects",
+            "Look for supervised internships when eligible"
+        ],
+        "example_employers": [
+            "TCS",
+            "Infosys",
+            "Wipro",
+            "Accenture",
+            "Microsoft",
+            "Google"
+        ]
+    },
+    {
+        "career_id": "C002",
+        "career_name": "Data Analyst",
+        "category": "Data and Analytics",
+        "description": "Studies data, identifies patterns and presents useful information to support decisions.",
+        "interests": [
+            "Data Science",
+            "Computers/Technology",
+            "Banking/Finance",
+            "Business"
+        ],
+        "required_skills": [
+            "Excel",
+            "SQL",
+            "Data Analysis",
+            "Mathematics",
+            "Logical Thinking",
+            "Communication"
+        ],
+        "education_paths": [
+            "BSc",
+            "BCA",
+            "BCom",
+            "BBA",
+            "BE",
+            "BTech",
+            "BSc AIML"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Commerce"
+        ],
+        "learning_direction": [
+            "Excel",
+            "SQL",
+            "Statistics",
+            "Data visualisation",
+            "Data analysis projects"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "6–12",
+            "experienced": "12–22+",
+            "note": "Indicative annual salary ranges; tools, industry and experience affect pay."
+        },
+        "education_duration": {
+            "BSc": "3–4 years, depending on programme",
+            "BCA": "3 years (some institutions offer 4-year programmes)",
+            "BCom": "3–4 years, depending on programme",
+            "BBA": "3–4 years, depending on programme",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "BSc AIML": "3–4 years, depending on programme"
+        },
+        "additional_learning_time": "4–9 months to learn spreadsheet analysis, SQL, basic statistics and visualisation through practice.",
+        "demand_level": "High",
+        "demand_note": "Data analysis is relevant to many industries, but the number of openings changes with business needs and experience requirements.",
+        "job_responsibilities": [
+            "Collect and organise data",
+            "Clean datasets",
+            "Identify trends and patterns",
+            "Create reports and dashboards",
+            "Explain findings to decision-makers"
+        ],
+        "career_progression": [
+            "Junior Data Analyst",
+            "Data Analyst",
+            "Senior Data Analyst",
+            "Analytics Lead",
+            "Analytics Manager"
+        ],
+        "certifications": [
+            "Microsoft Power BI Data Analyst Associate",
+            "Google Data Analytics Professional Certificate",
+            "Relevant SQL and Excel courses"
+        ],
+        "practical_projects": [
+            "Analyse a public sales dataset",
+            "Create a Power BI dashboard",
+            "Prepare a report on student survey results"
+        ],
+        "practical_experience": [
+            "Build a portfolio of data analysis projects",
+            "Practise using public datasets",
+            "Look for supervised internships when eligible"
+        ],
+        "example_employers": [
+            "Accenture",
+            "Deloitte",
+            "TCS",
+            "Infosys",
+            "Amazon",
+            "Wipro"
+        ]
+    },
+    {
+        "career_id": "C003",
+        "career_name": "Machine Learning Engineer",
+        "category": "Artificial Intelligence",
+        "description": "Builds and improves computer systems that learn patterns from data.",
+        "interests": [
+            "AI/ML",
+            "Data Science",
+            "Computers/Technology",
+            "Science/Research"
+        ],
+        "required_skills": [
+            "Python",
+            "Mathematics",
+            "Data Analysis",
+            "Problem Solving",
+            "Logical Thinking"
+        ],
+        "education_paths": [
+            "BSc",
+            "BSc AIML",
+            "BE",
+            "BTech",
+            "MSc",
+            "MTech"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Advanced Python",
+            "Mathematics and statistics",
+            "Machine learning",
+            "Model development"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "4–8",
+            "mid_level": "8–18",
+            "experienced": "18–35+",
+            "note": "Indicative annual salary ranges; specialised skills and employer type can change pay considerably."
+        },
+        "education_duration": {
+            "BSc": "3–4 years, depending on programme",
+            "BSc AIML": "3–4 years, depending on programme",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "MSc": "Usually 2 years",
+            "MTech": "Usually 2 years"
+        },
+        "additional_learning_time": "12–24 months of focused study and projects after programming and mathematics foundations.",
+        "demand_level": "Growing",
+        "demand_note": "AI and machine learning applications are expanding, but specialised roles often require strong programming, mathematics and practical experience.",
+        "job_responsibilities": [
+            "Prepare datasets",
+            "Train machine learning models",
+            "Evaluate model performance",
+            "Improve model accuracy and efficiency",
+            "Work with software and data teams"
+        ],
+        "career_progression": [
+            "Junior ML Engineer",
+            "Machine Learning Engineer",
+            "Senior ML Engineer",
+            "ML Tech Lead",
+            "AI Architect or AI Engineering Manager"
+        ],
+        "certifications": [
+            "Machine Learning Specialization by DeepLearning.AI",
+            "Relevant cloud machine learning certifications",
+            "TensorFlow or PyTorch learning courses"
+        ],
+        "practical_projects": [
+            "Build a student performance prediction model",
+            "Create an image classification project",
+            "Develop a recommendation system"
+        ],
+        "practical_experience": [
+            "Complete end-to-end ML projects",
+            "Participate in data science competitions",
+            "Look for supervised research or industry internships when eligible"
+        ],
+        "example_employers": [
+            "Google",
+            "Microsoft",
+            "Amazon",
+            "IBM",
+            "TCS",
+            "Infosys"
+        ]
+    },
+    {
+        "career_id": "C004",
+        "career_name": "Cybersecurity Analyst",
+        "category": "Cybersecurity",
+        "description": "Helps organisations protect their computer systems, networks and information.",
+        "interests": [
+            "Cybersecurity",
+            "Computers/Technology",
+            "Law/Government"
+        ],
+        "required_skills": [
+            "Problem Solving",
+            "Logical Thinking",
+            "Computer Basics",
+            "Networking",
+            "Critical Thinking"
+        ],
+        "education_paths": [
+            "BCA",
+            "BSc",
+            "BE",
+            "BTech",
+            "MCA"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Computer networks",
+            "Operating systems",
+            "Cybersecurity fundamentals",
+            "Defensive security"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "6–14",
+            "experienced": "14–25+",
+            "note": "Indicative annual salary ranges; security specialisation and certifications affect pay."
+        },
+        "education_duration": {
+            "BCA": "3 years (some institutions offer 4-year programmes)",
+            "BSc": "3–4 years, depending on programme",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "MCA": "Usually 2 years; eligibility and duration depend on institution"
+        },
+        "additional_learning_time": "6–12 months for networking, operating systems and defensive security foundations; advanced skills take longer.",
+        "demand_level": "Growing",
+        "demand_note": "Organisations need to manage digital security risks, but job requirements vary across security operations, governance and specialist roles.",
+        "job_responsibilities": [
+            "Monitor security alerts",
+            "Review system logs",
+            "Identify potential vulnerabilities",
+            "Help investigate security incidents",
+            "Prepare security reports"
+        ],
+        "career_progression": [
+            "Security Operations Centre Analyst",
+            "Cybersecurity Analyst",
+            "Senior Security Analyst",
+            "Security Consultant",
+            "Security Manager"
+        ],
+        "certifications": [
+            "CompTIA Security+",
+            "Cisco Certified Support Technician Cybersecurity",
+            "ISC2 Certified in Cybersecurity"
+        ],
+        "practical_projects": [
+            "Create a home network security checklist",
+            "Study sample security logs in a safe lab",
+            "Prepare a defensive security awareness guide"
+        ],
+        "practical_experience": [
+            "Use authorised beginner cybersecurity labs",
+            "Practise defensive monitoring in a controlled environment",
+            "Look for supervised internships when eligible"
+        ],
+        "example_employers": [
+            "IBM",
+            "Deloitte",
+            "Accenture",
+            "TCS",
+            "Infosys",
+            "Wipro"
+        ]
+    },
+    {
+        "career_id": "C005",
+        "career_name": "UI/UX Designer",
+        "category": "Design and Creativity",
+        "description": "Designs the appearance and user experience of websites and digital applications.",
+        "interests": [
+            "Arts/Drawing",
+            "Fashion/Design",
+            "Computers/Technology",
+            "Architecture/Interior"
+        ],
+        "required_skills": [
+            "Creativity",
+            "Drawing",
+            "Graphic Design",
+            "Problem Solving",
+            "Communication"
+        ],
+        "education_paths": [
+            "BA",
+            "BDes",
+            "BCA",
+            "BSc",
+            "BFA"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Commerce",
+            "Arts/Humanities",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Design principles",
+            "User research",
+            "Wireframing",
+            "Prototyping",
+            "Portfolio projects"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "6–12",
+            "experienced": "12–22+",
+            "note": "Indicative annual salary ranges; portfolio quality and design specialisation matter."
+        },
+        "education_duration": {
+            "BA": "3–4 years, depending on programme",
+            "BDes": "Usually 4 years",
+            "BCA": "3 years (some institutions offer 4-year programmes)",
+            "BSc": "3–4 years, depending on programme",
+            "BFA": "Usually 4 years"
+        },
+        "additional_learning_time": "4–9 months to learn design fundamentals and create initial portfolio projects; professional development continues with experience.",
+        "demand_level": "Moderate to Growing",
+        "demand_note": "Digital product teams use UI/UX design, but openings depend on product activity, company size and portfolio strength.",
+        "job_responsibilities": [
+            "Understand user needs",
+            "Create wireframes",
+            "Design user interfaces",
+            "Build prototypes",
+            "Test and improve user experiences"
+        ],
+        "career_progression": [
+            "Junior UI/UX Designer",
+            "UI/UX Designer",
+            "Senior Designer",
+            "Design Lead",
+            "Product Design Manager"
+        ],
+        "certifications": [
+            "Google UX Design Professional Certificate",
+            "Relevant Figma courses",
+            "Human-computer interaction courses"
+        ],
+        "practical_projects": [
+            "Redesign a college website interface",
+            "Create a mobile app prototype",
+            "Conduct a small user experience study"
+        ],
+        "practical_experience": [
+            "Build a design portfolio",
+            "Participate in supervised design projects",
+            "Seek feedback from users and experienced designers"
+        ],
+        "example_employers": [
+            "Adobe",
+            "Google",
+            "Microsoft",
+            "Accenture",
+            "Infosys",
+            "TCS"
+        ]
+    },
+    {
+        "career_id": "C006",
+        "career_name": "Digital Marketing Specialist",
+        "category": "Marketing and Media",
+        "description": "Promotes products and services through digital platforms and online marketing strategies.",
+        "interests": [
+            "Sales/Marketing",
+            "Business",
+            "Media/Communication",
+            "Writing/Literature"
+        ],
+        "required_skills": [
+            "Communication",
+            "Writing",
+            "Creativity",
+            "Digital Marketing",
+            "Data Analysis"
+        ],
+        "education_paths": [
+            "BBA",
+            "BCom",
+            "BA",
+            "MBA",
+            "Other"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Arts/Humanities",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Marketing fundamentals",
+            "Social media marketing",
+            "SEO",
+            "Content strategy",
+            "Campaign analysis"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "5–10",
+            "experienced": "10–18+",
+            "note": "Indicative annual salary ranges; agency, industry and campaign experience affect pay."
+        },
+        "education_duration": {
+            "BBA": "3–4 years, depending on programme",
+            "BCom": "3–4 years, depending on programme",
+            "BA": "3–4 years, depending on programme",
+            "MBA": "Usually 2 years",
+            "Other": "Duration depends on the selected diploma or certificate course"
+        },
+        "additional_learning_time": "3–6 months for introductory digital marketing skills and practical campaign exercises.",
+        "demand_level": "High",
+        "demand_note": "Businesses use digital channels for promotion, but demand differs by platform, industry and marketing specialisation.",
+        "job_responsibilities": [
+            "Plan digital campaigns",
+            "Manage social media content",
+            "Research keywords",
+            "Review campaign performance",
+            "Prepare marketing reports"
+        ],
+        "career_progression": [
+            "Marketing Assistant",
+            "Digital Marketing Executive",
+            "Digital Marketing Specialist",
+            "Marketing Manager",
+            "Head of Digital Marketing"
+        ],
+        "certifications": [
+            "Google Ads certifications",
+            "Google Analytics learning courses",
+            "HubSpot Academy digital marketing courses"
+        ],
+        "practical_projects": [
+            "Create a sample social media campaign",
+            "Prepare an SEO plan for a sample website",
+            "Analyse engagement data from a practice campaign"
+        ],
+        "practical_experience": [
+            "Build sample campaigns for a portfolio",
+            "Work on supervised college or community projects",
+            "Seek supervised internships when eligible"
+        ],
+        "example_employers": [
+            "WPP",
+            "Publicis Groupe",
+            "Dentsu",
+            "Accenture",
+            "TCS",
+            "Digital marketing agencies"
+        ]
+    },
+    {
+        "career_id": "C007",
+        "career_name": "Business Analyst",
+        "category": "Business and Management",
+        "description": "Analyses business needs and helps organisations improve their processes and decisions.",
+        "interests": [
+            "Business",
+            "Banking/Finance",
+            "Computers/Technology",
+            "Data Science"
+        ],
+        "required_skills": [
+            "Communication",
+            "Problem Solving",
+            "Critical Thinking",
+            "Excel",
+            "Data Analysis",
+            "Teamwork"
+        ],
+        "education_paths": [
+            "BBA",
+            "BCom",
+            "BCA",
+            "BA",
+            "BE",
+            "BTech",
+            "MBA"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Science",
+            "Arts/Humanities"
+        ],
+        "learning_direction": [
+            "Business fundamentals",
+            "Excel",
+            "Data analysis",
+            "Documentation",
+            "Business case studies"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3.5–6",
+            "mid_level": "6–13",
+            "experienced": "13–24+",
+            "note": "Indicative annual salary ranges; domain knowledge and analytical skills affect pay."
+        },
+        "education_duration": {
+            "BBA": "3–4 years, depending on programme",
+            "BCom": "3–4 years, depending on programme",
+            "BCA": "3 years (some institutions offer 4-year programmes)",
+            "BA": "3–4 years, depending on programme",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "MBA": "Usually 2 years"
+        },
+        "additional_learning_time": "4–8 months for business analysis foundations, documentation, spreadsheet skills and case studies.",
+        "demand_level": "Moderate to Growing",
+        "demand_note": "Business analysis is used in consulting, banking, technology and operations; role expectations differ across sectors.",
+        "job_responsibilities": [
+            "Understand business requirements",
+            "Speak with stakeholders",
+            "Document processes",
+            "Analyse business information",
+            "Help teams evaluate solutions"
+        ],
+        "career_progression": [
+            "Junior Business Analyst",
+            "Business Analyst",
+            "Senior Business Analyst",
+            "Lead Business Analyst",
+            "Product or Business Analysis Manager"
+        ],
+        "certifications": [
+            "ECBA by IIBA",
+            "Microsoft Power BI learning courses",
+            "Relevant Agile and business analysis courses"
+        ],
+        "practical_projects": [
+            "Prepare requirements for a sample app",
+            "Create a business process flowchart",
+            "Analyse a sample business case"
+        ],
+        "practical_experience": [
+            "Practise writing requirement documents",
+            "Create process maps and case studies",
+            "Look for supervised internships when eligible"
+        ],
+        "example_employers": [
+            "Deloitte",
+            "Accenture",
+            "IBM",
+            "TCS",
+            "Infosys",
+            "Capgemini"
+        ]
+    },
+    {
+        "career_id": "C008",
+        "career_name": "Financial Analyst",
+        "category": "Finance and Banking",
+        "description": "Examines financial information and helps evaluate budgets, investments and business performance.",
+        "interests": [
+            "Banking/Finance",
+            "Business",
+            "Mathematics"
+        ],
+        "required_skills": [
+            "Mathematics",
+            "Excel",
+            "Data Analysis",
+            "Logical Thinking",
+            "Communication"
+        ],
+        "education_paths": [
+            "BCom",
+            "BBA",
+            "BA",
+            "BSc",
+            "MBA"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Science"
+        ],
+        "learning_direction": [
+            "Accounting fundamentals",
+            "Financial analysis",
+            "Excel",
+            "Financial reporting"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "6–14",
+            "experienced": "14–28+",
+            "note": "Indicative annual salary ranges; finance specialisation, employer and qualifications affect pay."
+        },
+        "education_duration": {
+            "BCom": "3–4 years, depending on programme",
+            "BBA": "3–4 years, depending on programme",
+            "BA": "3–4 years, depending on programme",
+            "BSc": "3–4 years, depending on programme",
+            "MBA": "Usually 2 years"
+        },
+        "additional_learning_time": "4–9 months for accounting, spreadsheet modelling and financial analysis foundations.",
+        "demand_level": "Moderate to Growing",
+        "demand_note": "Financial analysis is relevant to banks, companies and investment-related organisations; specialist roles may require additional qualifications.",
+        "job_responsibilities": [
+            "Review financial statements",
+            "Prepare financial reports",
+            "Analyse budgets and costs",
+            "Compare business performance",
+            "Support financial planning"
+        ],
+        "career_progression": [
+            "Finance Analyst",
+            "Financial Analyst",
+            "Senior Financial Analyst",
+            "Finance Manager",
+            "Finance Director"
+        ],
+        "certifications": [
+            "CFA Program (subject to eligibility and exam requirements)",
+            "NISM certifications relevant to the chosen role",
+            "Financial modelling courses"
+        ],
+        "practical_projects": [
+            "Prepare a sample company financial analysis",
+            "Create a budget and expense dashboard",
+            "Compare financial statements from public company reports"
+        ],
+        "practical_experience": [
+            "Practise financial modelling with public information",
+            "Build finance case studies",
+            "Seek supervised finance internships when eligible"
+        ],
+        "example_employers": [
+            "HDFC Bank",
+            "ICICI Bank",
+            "Axis Bank",
+            "Deloitte",
+            "KPMG",
+            "EY"
+        ]
+    },
+    {
+        "career_id": "C009",
+        "career_name": "Civil Engineer",
+        "category": "Engineering",
+        "description": "Plans, designs and helps oversee the construction of buildings and infrastructure.",
+        "interests": [
+            "Engineering/Construction",
+            "Mathematics",
+            "Architecture/Interior"
+        ],
+        "required_skills": [
+            "Mathematics",
+            "Problem Solving",
+            "Logical Thinking",
+            "Teamwork",
+            "Planning"
+        ],
+        "education_paths": [
+            "Diploma in Civil Engineering",
+            "BE",
+            "BTech"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Engineering mathematics",
+            "Engineering drawing",
+            "Construction materials",
+            "Structural fundamentals"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–4.5",
+            "mid_level": "4.5–9",
+            "experienced": "9–18+",
+            "note": "Indicative annual salary ranges; location, project type and employer affect pay."
+        },
+        "education_duration": {
+            "Diploma in Civil Engineering": "Usually 3 years after Class 10; lateral-entry routes may differ",
+            "BE": "4 years",
+            "BTech": "4 years"
+        },
+        "additional_learning_time": "6–12 months for introductory design software, technical drawing and practical project knowledge alongside formal study.",
+        "demand_level": "Moderate to Growing",
+        "demand_note": "Construction, transport and infrastructure projects create demand, but opportunities vary by region and project activity.",
+        "job_responsibilities": [
+            "Assist with construction planning",
+            "Read engineering drawings",
+            "Check materials and measurements",
+            "Support site supervision",
+            "Coordinate with project teams"
+        ],
+        "career_progression": [
+            "Graduate Engineer Trainee",
+            "Site or Design Engineer",
+            "Senior Civil Engineer",
+            "Project Manager",
+            "Engineering Consultant"
+        ],
+        "certifications": [
+            "AutoCAD training",
+            "Relevant BIM software courses",
+            "Project management courses after gaining experience"
+        ],
+        "practical_projects": [
+            "Prepare a basic building layout drawing",
+            "Create a model of a small structure",
+            "Study construction material properties"
+        ],
+        "practical_experience": [
+            "Complete supervised site visits",
+            "Practise engineering drawings",
+            "Seek supervised internships with construction or design organisations"
+        ],
+        "example_employers": [
+            "Larsen & Toubro",
+            "Tata Projects",
+            "Shapoorji Pallonji",
+            "Afcons Infrastructure",
+            "Government engineering departments"
+        ]
+    },
+    {
+        "career_id": "C010",
+        "career_name": "Teacher",
+        "category": "Education",
+        "description": "Teaches students, explains concepts and supports their academic development.",
+        "interests": [
+            "Teaching",
+            "Writing/Literature",
+            "Science/Research",
+            "Psychology/Human Behaviour"
+        ],
+        "required_skills": [
+            "Communication",
+            "Public Speaking",
+            "Creativity",
+            "Planning",
+            "Teamwork"
+        ],
+        "education_paths": [
+            "BA",
+            "BSc",
+            "BCom",
+            "BEd",
+            "MA",
+            "MSc"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Commerce",
+            "Arts/Humanities",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Subject knowledge",
+            "Teaching methods",
+            "Communication",
+            "Lesson planning",
+            "Classroom practice"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–4.5",
+            "mid_level": "4.5–8",
+            "experienced": "8–14+",
+            "note": "Indicative annual salary ranges; school type, location, subject and eligibility affect pay."
+        },
+        "education_duration": {
+            "BA": "3–4 years, depending on programme",
+            "BSc": "3–4 years, depending on programme",
+            "BCom": "3–4 years, depending on programme",
+            "BEd": "Usually 2 years; eligibility and applicable rules must be checked",
+            "MA": "Usually 2 years",
+            "MSc": "Usually 2 years"
+        },
+        "additional_learning_time": "Teaching-method practice and classroom experience are developed alongside the required qualification.",
+        "demand_level": "Steady",
+        "demand_note": "Schools and educational organisations require teachers across subjects, but eligibility rules and vacancies vary by level and location.",
+        "job_responsibilities": [
+            "Prepare lesson plans",
+            "Explain subject concepts",
+            "Assess student learning",
+            "Support students",
+            "Communicate with parents and colleagues"
+        ],
+        "career_progression": [
+            "Assistant Teacher",
+            "Teacher",
+            "Senior Teacher",
+            "Academic Coordinator",
+            "Principal or Education Administrator"
+        ],
+        "certifications": [
+            "Teacher eligibility examinations where applicable",
+            "Subject-specific professional development",
+            "Educational technology courses"
+        ],
+        "practical_projects": [
+            "Prepare a sample lesson plan",
+            "Create a learning worksheet",
+            "Develop a short educational presentation"
+        ],
+        "practical_experience": [
+            "Practise supervised teaching demonstrations",
+            "Volunteer in appropriate educational activities",
+            "Check the qualification and eligibility rules for the intended teaching level"
+        ],
+        "example_employers": [
+            "Kendriya Vidyalaya Sangathan",
+            "Navodaya Vidyalaya Samiti",
+            "State government schools",
+            "Private schools",
+            "Education organisations"
+        ]
+    },
+    {
+        "career_id": "C011",
+        "career_name": "Cloud Engineer",
+        "category": "Technology",
+        "description": "Builds and maintains cloud-based infrastructure, platforms and services.",
+        "interests": [
+            "Computers/Technology",
+            "Engineering/Construction",
+            "AI/ML"
+        ],
+        "required_skills": [
+            "Computer Basics",
+            "Networking",
+            "Problem Solving",
+            "Logical Thinking",
+            "Python",
+            "Teamwork"
+        ],
+        "education_paths": [
+            "BCA",
+            "BSc",
+            "BE",
+            "BTech",
+            "MCA",
+            "MTech"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Linux and networking",
+            "Cloud computing fundamentals",
+            "Virtualisation and storage",
+            "Cloud security and monitoring"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "6–14",
+            "experienced": "14–28+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BCA": "3 years (some institutions offer 4-year programmes)",
+            "BSc": "3–4 years, depending on programme",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "MCA": "Usually 2 years",
+            "MTech": "Usually 2 years"
+        },
+        "additional_learning_time": "6–12 months for cloud, networking and Linux foundations alongside practical labs.",
+        "demand_level": "Growing",
+        "demand_note": "Cloud adoption creates opportunities, but entry-level roles commonly expect networking, operating-system and platform fundamentals.",
+        "job_responsibilities": [
+            "Configure cloud resources",
+            "Monitor availability and performance",
+            "Manage backups and access controls",
+            "Support deployment and troubleshooting"
+        ],
+        "career_progression": [
+            "Cloud Support Associate",
+            "Cloud Engineer",
+            "Senior Cloud Engineer",
+            "Cloud Architect",
+            "Cloud Engineering Manager"
+        ],
+        "certifications": [
+            "AWS Certified Cloud Practitioner",
+            "Microsoft Azure Fundamentals",
+            "Google Cloud Digital Leader"
+        ],
+        "practical_projects": [
+            "Deploy a static website to a cloud platform",
+            "Create a basic cloud storage and access plan",
+            "Document a cloud architecture for a sample application"
+        ],
+        "practical_experience": [
+            "Practise in authorised free learning environments",
+            "Build documented cloud projects",
+            "Seek supervised internships when eligible"
+        ],
+        "example_employers": [
+            "Amazon Web Services",
+            "Microsoft",
+            "Google Cloud",
+            "Accenture",
+            "TCS",
+            "Infosys"
+        ]
+    },
+    {
+        "career_id": "C012",
+        "career_name": "DevOps Engineer",
+        "category": "Technology",
+        "description": "Helps software teams automate building, testing, releasing and operating applications.",
+        "interests": [
+            "Computers/Technology",
+            "Engineering/Construction",
+            "AI/ML"
+        ],
+        "required_skills": [
+            "Python",
+            "Problem Solving",
+            "Logical Thinking",
+            "Computer Basics",
+            "Teamwork",
+            "Planning"
+        ],
+        "education_paths": [
+            "BCA",
+            "BSc",
+            "BE",
+            "BTech",
+            "MCA"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Linux and command line",
+            "Git and version control",
+            "CI/CD concepts",
+            "Containers and cloud fundamentals",
+            "Monitoring"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "6–15",
+            "experienced": "15–30+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BCA": "3 years (some institutions offer 4-year programmes)",
+            "BSc": "3–4 years, depending on programme",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "MCA": "Usually 2 years"
+        },
+        "additional_learning_time": "6–12 months after basic programming and operating-system knowledge to practise automation and deployment tools.",
+        "demand_level": "Growing",
+        "demand_note": "Many software teams use automation and cloud infrastructure; openings vary with experience and platform skills.",
+        "job_responsibilities": [
+            "Automate build and test workflows",
+            "Maintain deployment pipelines",
+            "Monitor application services",
+            "Collaborate with development and operations teams"
+        ],
+        "career_progression": [
+            "Junior DevOps Engineer",
+            "DevOps Engineer",
+            "Senior DevOps Engineer",
+            "Platform Engineer",
+            "DevOps or Platform Lead"
+        ],
+        "certifications": [
+            "AWS Cloud Practitioner",
+            "Microsoft Azure Fundamentals",
+            "Linux and Kubernetes learning courses"
+        ],
+        "practical_projects": [
+            "Create a basic CI pipeline for a sample app",
+            "Containerise a simple web application",
+            "Document a monitoring plan for a demo service"
+        ],
+        "practical_experience": [
+            "Use sandbox environments and sample repositories",
+            "Document automation projects",
+            "Seek supervised internships when eligible"
+        ],
+        "example_employers": [
+            "Accenture",
+            "Amazon",
+            "Microsoft",
+            "IBM",
+            "TCS",
+            "Infosys"
+        ]
+    },
+    {
+        "career_id": "C013",
+        "career_name": "Doctor",
+        "category": "Healthcare & Medicine",
+        "description": "Diagnoses illnesses, advises patients and provides medical care after completing the required medical education and registration.",
+        "interests": [
+            "Healthcare",
+            "Science/Research",
+            "Psychology/Human Behaviour"
+        ],
+        "required_skills": [
+            "Communication",
+            "Critical Thinking",
+            "Mathematics",
+            "Reading and Research",
+            "Decision Making",
+            "Teamwork"
+        ],
+        "education_paths": [
+            "MBBS",
+            "MD",
+            "MS"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Biology and chemistry foundations",
+            "Medical entrance and degree preparation",
+            "Clinical sciences",
+            "Supervised clinical training",
+            "Medical ethics"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "6–12",
+            "mid_level": "8–20",
+            "experienced": "20–50+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "MBBS": "Typically 5.5 years including compulsory internship",
+            "MD": "Usually 3 years after MBBS",
+            "MS": "Usually 3 years after MBBS"
+        },
+        "additional_learning_time": "Formal medical education and supervised clinical training are essential; this is not a short-course career path.",
+        "demand_level": "Steady",
+        "demand_note": "Healthcare services require qualified doctors, while opportunities and specialisations vary by region and institution.",
+        "job_responsibilities": [
+            "Examine patients",
+            "Interpret clinical information",
+            "Explain diagnoses and treatment options",
+            "Maintain medical records",
+            "Coordinate patient care"
+        ],
+        "career_progression": [
+            "Medical Student",
+            "Junior Resident",
+            "Medical Officer or Specialist",
+            "Senior Consultant",
+            "Department Head"
+        ],
+        "certifications": [
+            "Recognised medical degree and registration",
+            "Specialty training recognised by the relevant medical authority",
+            "Continuing medical education"
+        ],
+        "practical_projects": [
+            "Prepare a health-awareness presentation using reliable sources",
+            "Create a basic anatomy learning model",
+            "Develop a patient-education leaflet under teacher guidance"
+        ],
+        "practical_experience": [
+            "Complete required supervised clinical rotations",
+            "Follow professional ethics and patient privacy",
+            "Check current medical council eligibility and registration rules"
+        ],
+        "example_employers": [
+            "Government hospitals",
+            "Public health institutions",
+            "Private hospitals",
+            "Medical colleges",
+            "Research hospitals"
+        ]
+    },
+    {
+        "career_id": "C014",
+        "career_name": "Pharmacist",
+        "category": "Healthcare & Medicine",
+        "description": "Prepares, reviews and dispenses medicines and provides guidance on their safe and appropriate use.",
+        "interests": [
+            "Healthcare",
+            "Science/Research"
+        ],
+        "required_skills": [
+            "Communication",
+            "Mathematics",
+            "Attention to Detail",
+            "Planning",
+            "Critical Thinking",
+            "Computer Basics"
+        ],
+        "education_paths": [
+            "DPharm",
+            "BPharm",
+            "PharmD",
+            "MPharm"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Human biology and chemistry",
+            "Pharmaceutical sciences",
+            "Medicine safety",
+            "Dispensing and pharmacy practice",
+            "Professional regulations"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–4",
+            "mid_level": "3.5–7",
+            "experienced": "7–14+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "DPharm": "Usually 2 years plus applicable practical training",
+            "BPharm": "Usually 4 years",
+            "PharmD": "Usually 6 years including internship/residency components",
+            "MPharm": "Usually 2 years after BPharm"
+        },
+        "additional_learning_time": "Practical pharmacy training is part of the formal qualification; additional learning depends on the chosen specialisation.",
+        "demand_level": "Steady",
+        "demand_note": "Pharmacists work in community, hospital, industry and regulatory settings; registration and role requirements apply.",
+        "job_responsibilities": [
+            "Review prescriptions within professional scope",
+            "Dispense medicines accurately",
+            "Explain medicine-use instructions",
+            "Maintain inventory and records",
+            "Follow pharmacy regulations"
+        ],
+        "career_progression": [
+            "Trainee Pharmacist",
+            "Registered Pharmacist",
+            "Senior Pharmacist",
+            "Pharmacy Manager",
+            "Clinical or Industry Specialist"
+        ],
+        "certifications": [
+            "Registered pharmacy qualification and licence as required",
+            "Good Pharmacy Practice learning",
+            "Pharmacovigilance courses"
+        ],
+        "practical_projects": [
+            "Create a medicine-storage awareness poster",
+            "Prepare a mock pharmacy inventory sheet",
+            "Develop a medicine-safety information leaflet"
+        ],
+        "practical_experience": [
+            "Complete supervised practical training",
+            "Follow dispensing and privacy rules",
+            "Check registration requirements with the relevant pharmacy authority"
+        ],
+        "example_employers": [
+            "Hospital pharmacies",
+            "Community pharmacies",
+            "Pharmaceutical companies",
+            "Government health services",
+            "Clinical research organisations"
+        ]
+    },
+    {
+        "career_id": "C015",
+        "career_name": "Physiotherapist",
+        "category": "Healthcare & Medicine",
+        "description": "Helps people improve movement, mobility and physical function through assessment and rehabilitation.",
+        "interests": [
+            "Healthcare",
+            "Sports",
+            "Science/Research",
+            "Psychology/Human Behaviour"
+        ],
+        "required_skills": [
+            "Communication",
+            "Critical Thinking",
+            "Teamwork",
+            "Problem Solving",
+            "Planning",
+            "Reading and Research"
+        ],
+        "education_paths": [
+            "BPT",
+            "MPT"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Human anatomy and physiology",
+            "Movement science",
+            "Therapeutic exercise principles",
+            "Rehabilitation methods",
+            "Clinical practice"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–4",
+            "mid_level": "4–7",
+            "experienced": "7–14+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BPT": "Usually 4–4.5 years including internship, depending on institution",
+            "MPT": "Usually 2 years after BPT"
+        },
+        "additional_learning_time": "Formal study and supervised clinical placements are required; specialist learning continues after graduation.",
+        "demand_level": "Growing",
+        "demand_note": "Rehabilitation and mobility services are used in hospitals, clinics and sports settings; local demand varies.",
+        "job_responsibilities": [
+            "Assess movement and functional ability",
+            "Plan rehabilitation programmes",
+            "Guide therapeutic exercises",
+            "Track patient progress",
+            "Document treatment"
+        ],
+        "career_progression": [
+            "Physiotherapy Intern",
+            "Physiotherapist",
+            "Senior Physiotherapist",
+            "Clinical Specialist",
+            "Rehabilitation Department Lead"
+        ],
+        "certifications": [
+            "Recognised physiotherapy qualification and registration where applicable",
+            "Sports rehabilitation courses",
+            "Evidence-based rehabilitation learning"
+        ],
+        "practical_projects": [
+            "Create an anatomy learning chart",
+            "Prepare an ergonomics awareness guide",
+            "Design a general mobility education presentation with qualified supervision"
+        ],
+        "practical_experience": [
+            "Complete supervised clinical placements",
+            "Observe rehabilitation practice with permission",
+            "Follow professional scope and patient-safety rules"
+        ],
+        "example_employers": [
+            "Hospitals",
+            "Rehabilitation centres",
+            "Sports organisations",
+            "Physiotherapy clinics",
+            "Community health services"
+        ]
+    },
+    {
+        "career_id": "C016",
+        "career_name": "Nutritionist",
+        "category": "Healthcare & Medicine",
+        "description": "Uses nutrition science to provide food and nutrition guidance in community, wellness and other settings; clinical roles may require specific qualifications.",
+        "interests": [
+            "Healthcare",
+            "Science/Research",
+            "Sports",
+            "Agriculture/Environment"
+        ],
+        "required_skills": [
+            "Communication",
+            "Mathematics",
+            "Reading and Research",
+            "Critical Thinking",
+            "Planning",
+            "Data Analysis"
+        ],
+        "education_paths": [
+            "BSc Nutrition and Dietetics",
+            "BSc Food Science",
+            "BSc Home Science",
+            "MSc Nutrition"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Human nutrition",
+            "Food science",
+            "Diet planning principles",
+            "Public health nutrition",
+            "Research and communication"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–4",
+            "mid_level": "3.5–7",
+            "experienced": "7–14+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BSc Nutrition and Dietetics": "Usually 3–4 years, depending on programme",
+            "BSc Food Science": "Usually 3–4 years",
+            "BSc Home Science": "Usually 3–4 years",
+            "MSc Nutrition": "Usually 2 years"
+        },
+        "additional_learning_time": "6–12 months of supervised projects and additional study can build practical understanding; clinical practice has separate qualification requirements.",
+        "demand_level": "Growing",
+        "demand_note": "Nutrition awareness is relevant to healthcare, sports and community programmes; job titles and clinical scope differ.",
+        "job_responsibilities": [
+            "Explain general nutrition principles",
+            "Prepare educational material",
+            "Support food and nutrition programmes",
+            "Review dietary information within role scope",
+            "Maintain records"
+        ],
+        "career_progression": [
+            "Nutrition Assistant",
+            "Nutritionist",
+            "Senior Nutritionist",
+            "Programme Coordinator",
+            "Nutrition Consultant or Manager"
+        ],
+        "certifications": [
+            "Relevant university nutrition courses",
+            "Public health nutrition courses",
+            "Food safety learning"
+        ],
+        "practical_projects": [
+            "Prepare a balanced-meal education chart",
+            "Analyse a sample food label",
+            "Create a community nutrition awareness presentation"
+        ],
+        "practical_experience": [
+            "Use reliable scientific sources",
+            "Seek supervised field experience",
+            "Check local rules before providing clinical diet advice"
+        ],
+        "example_employers": [
+            "Hospitals and wellness centres",
+            "Public health organisations",
+            "Food companies",
+            "Sports organisations",
+            "Research institutions"
+        ]
+    },
+    {
+        "career_id": "C017",
+        "career_name": "Human Resources Manager",
+        "category": "Business & Management",
+        "description": "Supports an organisation's workforce through recruitment, employee development, workplace policies and people operations.",
+        "interests": [
+            "Business",
+            "Psychology/Human Behaviour",
+            "Teaching",
+            "Social Work"
+        ],
+        "required_skills": [
+            "Communication",
+            "Public Speaking",
+            "Teamwork",
+            "Leadership",
+            "Planning",
+            "Decision Making"
+        ],
+        "education_paths": [
+            "BBA",
+            "BCom",
+            "BA",
+            "MBA",
+            "MA Psychology"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Arts/Humanities",
+            "Science"
+        ],
+        "learning_direction": [
+            "Human resource fundamentals",
+            "Recruitment and onboarding",
+            "Workplace communication",
+            "Employment policies",
+            "People analytics"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–5",
+            "mid_level": "5–10",
+            "experienced": "10–22+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BBA": "3–4 years, depending on programme",
+            "BCom": "3–4 years, depending on programme",
+            "BA": "3–4 years, depending on programme",
+            "MBA": "Usually 2 years",
+            "MA Psychology": "Usually 2 years"
+        },
+        "additional_learning_time": "4–8 months for introductory HR concepts, spreadsheet skills and practical case studies.",
+        "demand_level": "Steady",
+        "demand_note": "Organisations need people operations, but role scope and hiring depend on organisation size and sector.",
+        "job_responsibilities": [
+            "Coordinate recruitment",
+            "Support onboarding",
+            "Maintain employee records",
+            "Assist with training programmes",
+            "Help implement workplace policies"
+        ],
+        "career_progression": [
+            "HR Assistant",
+            "HR Executive",
+            "HR Business Partner or Manager",
+            "Senior HR Manager",
+            "HR Director"
+        ],
+        "certifications": [
+            "SHRM or HRCI learning resources",
+            "HR analytics courses",
+            "Employment law fundamentals"
+        ],
+        "practical_projects": [
+            "Create a sample onboarding checklist",
+            "Design an employee feedback survey",
+            "Prepare a training-needs analysis for a fictional organisation"
+        ],
+        "practical_experience": [
+            "Practise professional communication",
+            "Complete supervised HR projects",
+            "Learn privacy and fair recruitment practices"
+        ],
+        "example_employers": [
+            "TCS",
+            "Infosys",
+            "HDFC Bank",
+            "Accenture",
+            "Large manufacturing and service organisations"
+        ]
+    },
+    {
+        "career_id": "C018",
+        "career_name": "Entrepreneur",
+        "category": "Business & Management",
+        "description": "Identifies a problem or opportunity and builds an organisation or venture to provide a product or service.",
+        "interests": [
+            "Business",
+            "Sales/Marketing",
+            "Computers/Technology",
+            "Arts/Drawing",
+            "Agriculture/Environment"
+        ],
+        "required_skills": [
+            "Creativity",
+            "Problem Solving",
+            "Communication",
+            "Decision Making",
+            "Planning",
+            "Leadership",
+            "Mathematics"
+        ],
+        "education_paths": [
+            "BBA",
+            "BCom",
+            "BA",
+            "BSc",
+            "BE",
+            "BTech",
+            "Any recognised degree"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Science",
+            "Arts/Humanities",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Problem discovery",
+            "Market research",
+            "Business models",
+            "Basic finance",
+            "Customer communication",
+            "Operations"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "Variable",
+            "mid_level": "Variable",
+            "experienced": "Variable",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BBA": "3–4 years, depending on programme",
+            "BCom": "3–4 years, depending on programme",
+            "BA": "3–4 years, depending on programme",
+            "BSc": "3–4 years, depending on programme",
+            "BE": "4 years",
+            "BTech": "4 years"
+        },
+        "additional_learning_time": "Learning is ongoing; begin with small supervised projects, market research and basic financial planning.",
+        "demand_level": "Variable",
+        "demand_note": "Entrepreneurial outcomes are uncertain and depend on customer needs, execution, funding and market conditions; there is no standard salary path.",
+        "job_responsibilities": [
+            "Identify customer problems",
+            "Research markets",
+            "Develop products or services",
+            "Manage budgets and operations",
+            "Build customer relationships"
+        ],
+        "career_progression": [
+            "Student Project Founder",
+            "Early-stage Founder",
+            "Business Owner",
+            "Founder or Managing Director",
+            "Portfolio Entrepreneur"
+        ],
+        "certifications": [
+            "Entrepreneurship development programmes",
+            "Small business accounting courses",
+            "Startup and innovation courses"
+        ],
+        "practical_projects": [
+            "Prepare a business model canvas",
+            "Conduct a supervised customer survey",
+            "Create a simple cost and revenue plan for a sample idea"
+        ],
+        "practical_experience": [
+            "Start with a low-risk academic project",
+            "Seek guidance from mentors",
+            "Check applicable business, tax and legal requirements before operating"
+        ],
+        "example_employers": [
+            "Self-employment and startups",
+            "Small and medium enterprises",
+            "Family businesses",
+            "Social enterprises",
+            "Incubators and innovation centres"
+        ]
+    },
+    {
+        "career_id": "C019",
+        "career_name": "Accountant",
+        "category": "Finance and Banking",
+        "description": "Records financial transactions, prepares accounts and supports accurate financial reporting and compliance.",
+        "interests": [
+            "Banking/Finance",
+            "Business",
+            "Mathematics"
+        ],
+        "required_skills": [
+            "Mathematics",
+            "Excel",
+            "Attention to Detail",
+            "Logical Thinking",
+            "Planning",
+            "Communication"
+        ],
+        "education_paths": [
+            "BCom",
+            "BBA",
+            "BA Economics",
+            "MCom",
+            "CA"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Science"
+        ],
+        "learning_direction": [
+            "Accounting principles",
+            "Bookkeeping",
+            "Tax fundamentals",
+            "Financial statements",
+            "Accounting software"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–8",
+            "experienced": "8–18+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BCom": "3–4 years, depending on programme",
+            "BBA": "3–4 years, depending on programme",
+            "BA Economics": "3–4 years, depending on programme",
+            "MCom": "Usually 2 years",
+            "CA": "Duration varies with exam route and completion timeline"
+        },
+        "additional_learning_time": "4–9 months for accounting software, spreadsheet practice and basic reporting alongside formal study.",
+        "demand_level": "Steady",
+        "demand_note": "Businesses and institutions require accounting support; statutory roles may require specific qualifications or professional membership.",
+        "job_responsibilities": [
+            "Record transactions",
+            "Reconcile accounts",
+            "Prepare financial statements",
+            "Support tax documentation",
+            "Maintain financial records"
+        ],
+        "career_progression": [
+            "Accounts Assistant",
+            "Accountant",
+            "Senior Accountant",
+            "Accounts Manager",
+            "Finance Controller"
+        ],
+        "certifications": [
+            "Tally or other accounting software courses",
+            "GST fundamentals courses",
+            "ICAI pathway information for CA aspirants"
+        ],
+        "practical_projects": [
+            "Prepare a sample ledger",
+            "Create a monthly expense statement",
+            "Build a basic reconciliation worksheet"
+        ],
+        "practical_experience": [
+            "Practise with fictional accounting data",
+            "Learn applicable accounting standards",
+            "Seek supervised accounting experience"
+        ],
+        "example_employers": [
+            "Accounting firms",
+            "Banks",
+            "Corporate finance departments",
+            "Government organisations",
+            "Small and medium enterprises"
+        ]
+    },
+    {
+        "career_id": "C020",
+        "career_name": "Investment Analyst",
+        "category": "Finance and Banking",
+        "description": "Researches companies, markets and financial information to support investment analysis and decision-making.",
+        "interests": [
+            "Banking/Finance",
+            "Business",
+            "Mathematics",
+            "Data Science"
+        ],
+        "required_skills": [
+            "Mathematics",
+            "Data Analysis",
+            "Excel",
+            "Critical Thinking",
+            "Reading and Research",
+            "Communication"
+        ],
+        "education_paths": [
+            "BCom",
+            "BBA Finance",
+            "BA Economics",
+            "BSc Statistics",
+            "MBA Finance"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Science"
+        ],
+        "learning_direction": [
+            "Economics and accounting",
+            "Financial statement analysis",
+            "Statistics",
+            "Valuation fundamentals",
+            "Market research and ethics"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "6–14",
+            "experienced": "14–30+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BCom": "3–4 years, depending on programme",
+            "BBA Finance": "3–4 years, depending on programme",
+            "BA Economics": "3–4 years, depending on programme",
+            "BSc Statistics": "3–4 years, depending on programme",
+            "MBA Finance": "Usually 2 years"
+        },
+        "additional_learning_time": "6–12 months for financial analysis foundations and supervised case-study practice.",
+        "demand_level": "Moderate to Growing",
+        "demand_note": "Research roles exist in financial institutions and advisory firms; specialised roles may require advanced qualifications and regulatory compliance.",
+        "job_responsibilities": [
+            "Research companies and sectors",
+            "Review financial statements",
+            "Build analytical models",
+            "Prepare research summaries",
+            "Track market and economic information"
+        ],
+        "career_progression": [
+            "Research Associate",
+            "Investment Analyst",
+            "Senior Analyst",
+            "Portfolio or Research Manager",
+            "Investment Director"
+        ],
+        "certifications": [
+            "CFA Program information and eligibility",
+            "NISM certifications relevant to the role",
+            "Financial modelling courses"
+        ],
+        "practical_projects": [
+            "Compare public annual reports",
+            "Prepare a sample company research note",
+            "Build a historical financial-ratio spreadsheet"
+        ],
+        "practical_experience": [
+            "Use public information and educational simulations",
+            "Avoid presenting practice analysis as financial advice",
+            "Check current regulatory and qualification requirements"
+        ],
+        "example_employers": [
+            "Banks",
+            "Asset management firms",
+            "Brokerage research teams",
+            "Investment research firms",
+            "Consulting organisations"
+        ]
+    },
+    {
+        "career_id": "C021",
+        "career_name": "Mechanical Engineer",
+        "category": "Engineering",
+        "description": "Designs, analyses and improves machines, mechanical systems and manufacturing processes.",
+        "interests": [
+            "Engineering/Construction",
+            "Automobiles",
+            "Mathematics",
+            "Computers/Technology"
+        ],
+        "required_skills": [
+            "Mathematics",
+            "Problem Solving",
+            "Logical Thinking",
+            "Creativity",
+            "Teamwork",
+            "Planning"
+        ],
+        "education_paths": [
+            "Diploma in Mechanical Engineering",
+            "BE",
+            "BTech",
+            "MTech"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Engineering mathematics and physics",
+            "Engineering drawing",
+            "Mechanics and materials",
+            "CAD and simulation",
+            "Manufacturing fundamentals"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4.5–9",
+            "experienced": "9–20+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "Diploma in Mechanical Engineering": "Usually 3 years after Class 10; lateral-entry routes may differ",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "MTech": "Usually 2 years"
+        },
+        "additional_learning_time": "6–12 months for introductory CAD tools and practical design exercises alongside formal study.",
+        "demand_level": "Steady",
+        "demand_note": "Manufacturing, energy, automotive and infrastructure sectors use mechanical engineering; hiring varies with industry cycles.",
+        "job_responsibilities": [
+            "Prepare engineering designs",
+            "Analyse mechanical components",
+            "Support testing and manufacturing",
+            "Review technical drawings",
+            "Improve equipment performance"
+        ],
+        "career_progression": [
+            "Graduate Engineer Trainee",
+            "Mechanical Engineer",
+            "Senior Design or Production Engineer",
+            "Engineering Manager",
+            "Technical Director"
+        ],
+        "certifications": [
+            "AutoCAD or SolidWorks training",
+            "Manufacturing quality courses",
+            "Relevant CAD and simulation courses"
+        ],
+        "practical_projects": [
+            "Design a simple mechanical component in CAD",
+            "Build a small model mechanism",
+            "Prepare a material comparison report"
+        ],
+        "practical_experience": [
+            "Complete supervised workshop practice",
+            "Follow laboratory and workshop safety rules",
+            "Seek supervised industrial training"
+        ],
+        "example_employers": [
+            "Larsen & Toubro",
+            "Tata Motors",
+            "Mahindra",
+            "BHEL",
+            "Siemens"
+        ]
+    },
+    {
+        "career_id": "C022",
+        "career_name": "Electrical Engineer",
+        "category": "Engineering",
+        "description": "Designs, tests and maintains electrical systems, equipment and power-related infrastructure.",
+        "interests": [
+            "Engineering/Construction",
+            "Computers/Technology",
+            "Mathematics",
+            "Science/Research"
+        ],
+        "required_skills": [
+            "Mathematics",
+            "Problem Solving",
+            "Logical Thinking",
+            "Attention to Detail",
+            "Teamwork",
+            "Planning"
+        ],
+        "education_paths": [
+            "Diploma in Electrical Engineering",
+            "BE",
+            "BTech",
+            "MTech"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Electrical circuit fundamentals",
+            "Electrical machines",
+            "Power systems",
+            "Control systems",
+            "Safety and testing"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4.5–9",
+            "experienced": "9–20+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "Diploma in Electrical Engineering": "Usually 3 years after Class 10; lateral-entry routes may differ",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "MTech": "Usually 2 years"
+        },
+        "additional_learning_time": "6–12 months for introductory simulation, testing and electrical design practice alongside formal study.",
+        "demand_level": "Steady",
+        "demand_note": "Power, manufacturing, infrastructure and renewable energy projects employ electrical engineers; requirements vary by role.",
+        "job_responsibilities": [
+            "Design or review electrical systems",
+            "Test electrical equipment",
+            "Support maintenance planning",
+            "Read circuit diagrams",
+            "Follow electrical safety standards"
+        ],
+        "career_progression": [
+            "Graduate Engineer Trainee",
+            "Electrical Engineer",
+            "Senior Electrical Engineer",
+            "Project or Design Manager",
+            "Engineering Consultant"
+        ],
+        "certifications": [
+            "Electrical safety courses",
+            "AutoCAD Electrical learning",
+            "Power systems courses"
+        ],
+        "practical_projects": [
+            "Create a basic circuit simulation",
+            "Prepare an energy-use audit for a sample building",
+            "Draw a simple electrical layout under supervision"
+        ],
+        "practical_experience": [
+            "Complete supervised laboratory work",
+            "Follow electrical safety procedures",
+            "Seek supervised industrial training"
+        ],
+        "example_employers": [
+            "BHEL",
+            "Siemens",
+            "Tata Power",
+            "Larsen & Toubro",
+            "State electricity utilities"
+        ]
+    },
+    {
+        "career_id": "C023",
+        "career_name": "Graphic Designer",
+        "category": "Arts, Design & Media",
+        "description": "Creates visual communication such as layouts, illustrations and graphics for print and digital media.",
+        "interests": [
+            "Arts/Drawing",
+            "Fashion/Design",
+            "Media/Communication",
+            "Computers/Technology"
+        ],
+        "required_skills": [
+            "Creativity",
+            "Drawing",
+            "Graphic Design",
+            "Communication",
+            "Photography",
+            "Time Management"
+        ],
+        "education_paths": [
+            "BDes",
+            "BFA",
+            "BA Design",
+            "Diploma in Graphic Design"
+        ],
+        "relevant_streams": [
+            "Arts/Humanities",
+            "Commerce",
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Design principles",
+            "Typography and colour",
+            "Layout and composition",
+            "Illustration tools",
+            "Portfolio development"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–8",
+            "experienced": "8–16+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BDes": "Usually 4 years",
+            "BFA": "Usually 4 years",
+            "BA Design": "3–4 years, depending on programme",
+            "Diploma in Graphic Design": "Duration varies by institution"
+        },
+        "additional_learning_time": "4–9 months to learn design tools and build a starter portfolio; advanced skills develop through practice.",
+        "demand_level": "Moderate to Growing",
+        "demand_note": "Businesses and media teams need visual content, while freelance and full-time opportunities depend on portfolio and specialisation.",
+        "job_responsibilities": [
+            "Create visual concepts",
+            "Design posters and layouts",
+            "Prepare digital graphics",
+            "Follow brand guidelines",
+            "Revise designs using feedback"
+        ],
+        "career_progression": [
+            "Junior Graphic Designer",
+            "Graphic Designer",
+            "Senior Designer",
+            "Art Director",
+            "Creative Director"
+        ],
+        "certifications": [
+            "Adobe design software courses",
+            "Figma learning courses",
+            "Typography and visual communication courses"
+        ],
+        "practical_projects": [
+            "Design a college event poster",
+            "Create a sample brand identity",
+            "Prepare a social media graphic set"
+        ],
+        "practical_experience": [
+            "Build a portfolio with original work",
+            "Seek feedback on design briefs",
+            "Respect image licensing and copyright"
+        ],
+        "example_employers": [
+            "Advertising agencies",
+            "Publishing houses",
+            "Media companies",
+            "Design studios",
+            "In-house creative teams"
+        ]
+    },
+    {
+        "career_id": "C024",
+        "career_name": "Animator",
+        "category": "Arts, Design & Media",
+        "description": "Creates moving visual sequences for films, games, advertisements, education and digital media.",
+        "interests": [
+            "Arts/Drawing",
+            "Music/Performing Arts",
+            "Computers/Technology",
+            "Media/Communication"
+        ],
+        "required_skills": [
+            "Creativity",
+            "Drawing",
+            "Graphic Design",
+            "Video Editing",
+            "Problem Solving",
+            "Time Management"
+        ],
+        "education_paths": [
+            "BDes Animation",
+            "BSc Animation",
+            "BA Animation",
+            "Diploma in Animation"
+        ],
+        "relevant_streams": [
+            "Arts/Humanities",
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Drawing and visual storytelling",
+            "Animation principles",
+            "2D or 3D tools",
+            "Character and scene design",
+            "Demo reel development"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–9",
+            "experienced": "9–18+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BDes Animation": "Usually 4 years",
+            "BSc Animation": "3–4 years, depending on programme",
+            "BA Animation": "3–4 years, depending on programme",
+            "Diploma in Animation": "Duration varies by institution"
+        },
+        "additional_learning_time": "6–12 months for basic animation software and short portfolio exercises.",
+        "demand_level": "Moderate to Growing",
+        "demand_note": "Animation is used across entertainment, advertising, games and learning content; project demand and portfolio quality matter.",
+        "job_responsibilities": [
+            "Create storyboards",
+            "Animate characters or objects",
+            "Prepare scenes and assets",
+            "Revise work based on direction",
+            "Coordinate with production teams"
+        ],
+        "career_progression": [
+            "Animation Trainee",
+            "2D or 3D Animator",
+            "Senior Animator",
+            "Animation Supervisor",
+            "Creative or Studio Director"
+        ],
+        "certifications": [
+            "Blender learning courses",
+            "Autodesk animation courses",
+            "Storyboarding and animation fundamentals"
+        ],
+        "practical_projects": [
+            "Create a short bouncing-object animation",
+            "Storyboard a short educational scene",
+            "Animate a simple character movement"
+        ],
+        "practical_experience": [
+            "Build an original demo reel",
+            "Practise with licensed tools and assets",
+            "Collaborate on supervised student projects"
+        ],
+        "example_employers": [
+            "Animation studios",
+            "Film and media production houses",
+            "Game studios",
+            "Advertising agencies",
+            "E-learning companies"
+        ]
+    },
+    {
+        "career_id": "C025",
+        "career_name": "Journalist",
+        "category": "Arts, Design & Media",
+        "description": "Researches, verifies and communicates news and information through print, broadcast and digital media.",
+        "interests": [
+            "Media/Communication",
+            "Writing/Literature",
+            "Law/Government",
+            "Social Work"
+        ],
+        "required_skills": [
+            "Writing",
+            "Communication",
+            "Reading and Research",
+            "Critical Thinking",
+            "Public Speaking",
+            "Time Management"
+        ],
+        "education_paths": [
+            "BA Journalism",
+            "BA Mass Communication",
+            "BJMC",
+            "MA Journalism"
+        ],
+        "relevant_streams": [
+            "Arts/Humanities",
+            "Commerce",
+            "Science"
+        ],
+        "learning_direction": [
+            "News writing",
+            "Interviewing and research",
+            "Fact-checking",
+            "Media law and ethics",
+            "Audio-visual and digital reporting"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–8",
+            "experienced": "8–18+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BA Journalism": "3–4 years, depending on programme",
+            "BA Mass Communication": "3–4 years, depending on programme",
+            "BJMC": "Usually 3 years",
+            "MA Journalism": "Usually 2 years"
+        },
+        "additional_learning_time": "4–8 months for reporting practice, editing tools and a small portfolio alongside formal study.",
+        "demand_level": "Moderate",
+        "demand_note": "Newsrooms and digital publishers recruit across formats, but opportunities depend on language, region and reporting specialisation.",
+        "job_responsibilities": [
+            "Research news topics",
+            "Interview sources",
+            "Verify information",
+            "Write and edit reports",
+            "Follow editorial and media ethics"
+        ],
+        "career_progression": [
+            "Reporting Intern",
+            "Reporter",
+            "Senior Correspondent",
+            "Editor",
+            "Editorial Head"
+        ],
+        "certifications": [
+            "Digital journalism courses",
+            "Fact-checking and media literacy courses",
+            "Video and audio reporting courses"
+        ],
+        "practical_projects": [
+            "Write a fact-checked campus news report",
+            "Prepare an interview-based feature",
+            "Create a short public-interest explainer"
+        ],
+        "practical_experience": [
+            "Practise with supervised college publications",
+            "Verify claims and protect source privacy",
+            "Follow media ethics and defamation laws"
+        ],
+        "example_employers": [
+            "Newspapers",
+            "TV news organisations",
+            "Digital publishers",
+            "Radio networks",
+            "News agencies"
+        ]
+    },
+    {
+        "career_id": "C026",
+        "career_name": "Research Scientist",
+        "category": "Education & Research",
+        "description": "Conducts systematic investigations to develop knowledge, test ideas and communicate scientific findings.",
+        "interests": [
+            "Science/Research",
+            "Healthcare",
+            "Data Science",
+            "Agriculture/Environment"
+        ],
+        "required_skills": [
+            "Reading and Research",
+            "Mathematics",
+            "Critical Thinking",
+            "Data Analysis",
+            "Problem Solving",
+            "Communication"
+        ],
+        "education_paths": [
+            "BSc",
+            "BS",
+            "MSc",
+            "BE",
+            "BTech",
+            "PhD"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Scientific method",
+            "Subject-specific foundations",
+            "Statistics and research methods",
+            "Laboratory or field methods",
+            "Scientific writing"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "5–12",
+            "experienced": "12–25+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BSc": "3–4 years, depending on programme",
+            "BS": "Usually 4 years",
+            "MSc": "Usually 2 years",
+            "BE": "4 years",
+            "BTech": "4 years",
+            "PhD": "Often 3–6 years or more, depending on field and institution"
+        },
+        "additional_learning_time": "Research careers generally require extended formal study and supervised research experience.",
+        "demand_level": "Growing",
+        "demand_note": "Research opportunities exist in universities, laboratories and industry; many independent research roles require postgraduate study or a doctorate.",
+        "job_responsibilities": [
+            "Develop research questions",
+            "Review scientific literature",
+            "Conduct experiments or field studies",
+            "Analyse results",
+            "Publish or present findings"
+        ],
+        "career_progression": [
+            "Research Assistant",
+            "Junior Research Fellow",
+            "Research Scientist",
+            "Senior Scientist",
+            "Principal Investigator"
+        ],
+        "certifications": [
+            "Research methodology courses",
+            "Statistics for research",
+            "Laboratory or field safety training"
+        ],
+        "practical_projects": [
+            "Prepare a literature review on a school-level topic",
+            "Analyse a small public dataset",
+            "Design a supervised classroom experiment"
+        ],
+        "practical_experience": [
+            "Participate in supervised research projects",
+            "Maintain accurate research records",
+            "Follow research ethics and safety requirements"
+        ],
+        "example_employers": [
+            "Universities",
+            "CSIR laboratories",
+            "ICAR institutes",
+            "Biotechnology companies",
+            "Government research centres"
+        ]
+    },
+    {
+        "career_id": "C027",
+        "career_name": "Lawyer",
+        "category": "Law & Public Services",
+        "description": "Advises clients, researches legal issues and represents parties in legal matters after meeting professional requirements.",
+        "interests": [
+            "Law/Government",
+            "Writing/Literature",
+            "Business",
+            "Social Work"
+        ],
+        "required_skills": [
+            "Communication",
+            "Public Speaking",
+            "Reading and Research",
+            "Critical Thinking",
+            "Writing",
+            "Decision Making"
+        ],
+        "education_paths": [
+            "BA LLB",
+            "BBA LLB",
+            "BCom LLB",
+            "LLB",
+            "LLM"
+        ],
+        "relevant_streams": [
+            "Arts/Humanities",
+            "Commerce",
+            "Science"
+        ],
+        "learning_direction": [
+            "Legal systems and constitutional foundations",
+            "Case reading and legal research",
+            "Legal writing",
+            "Advocacy and negotiation",
+            "Professional ethics"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–7",
+            "mid_level": "5–12",
+            "experienced": "12–30+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BA LLB": "Usually 5 years after Class 12",
+            "BBA LLB": "Usually 5 years after Class 12",
+            "BCom LLB": "Usually 5 years after Class 12",
+            "LLB": "Usually 3 years after a bachelor's degree",
+            "LLM": "Usually 1–2 years, depending on programme"
+        },
+        "additional_learning_time": "Formal law study, practical training and enrolment requirements apply; specialisation takes additional experience.",
+        "demand_level": "Steady",
+        "demand_note": "Legal services are needed across courts, companies and public institutions; practice rights depend on current rules and enrolment.",
+        "job_responsibilities": [
+            "Research laws and judgments",
+            "Draft legal documents",
+            "Advise clients within competence",
+            "Prepare cases",
+            "Represent clients where authorised"
+        ],
+        "career_progression": [
+            "Legal Intern",
+            "Junior Associate",
+            "Associate Lawyer",
+            "Senior Advocate or Partner",
+            "Legal Counsel"
+        ],
+        "certifications": [
+            "Bar Council-recognised legal education",
+            "Legal research and drafting courses",
+            "Moot court and mediation training"
+        ],
+        "practical_projects": [
+            "Prepare a case-law summary for study",
+            "Create a plain-language legal awareness leaflet",
+            "Take part in a supervised moot court"
+        ],
+        "practical_experience": [
+            "Complete required internships",
+            "Follow confidentiality and professional conduct rules",
+            "Check current Bar Council enrolment requirements"
+        ],
+        "example_employers": [
+            "Law firms",
+            "Courts and chambers",
+            "Corporate legal departments",
+            "Government legal services",
+            "Non-profit legal organisations"
+        ]
+    },
+    {
+        "career_id": "C028",
+        "career_name": "Civil Services Officer",
+        "category": "Law & Public Services",
+        "description": "Works in public administration and helps implement government programmes, policies and public services through the relevant recruitment route.",
+        "interests": [
+            "Law/Government",
+            "Defence/Public Services",
+            "Social Work",
+            "Writing/Literature"
+        ],
+        "required_skills": [
+            "Communication",
+            "Public Speaking",
+            "Reading and Research",
+            "Critical Thinking",
+            "Decision Making",
+            "Leadership",
+            "Time Management"
+        ],
+        "education_paths": [
+            "Any recognised bachelor's degree",
+            "BA",
+            "BSc",
+            "BCom",
+            "BE",
+            "BTech"
+        ],
+        "relevant_streams": [
+            "Arts/Humanities",
+            "Science",
+            "Commerce"
+        ],
+        "learning_direction": [
+            "Indian polity and governance",
+            "History and geography foundations",
+            "Economy and current affairs",
+            "Analytical writing",
+            "Public administration"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "As per government pay rules",
+            "mid_level": "As per government pay rules",
+            "experienced": "As per government pay rules",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "Any recognised bachelor's degree": "Usually 3–4 years, depending on programme",
+            "BA": "3–4 years, depending on programme",
+            "BSc": "3–4 years, depending on programme",
+            "BCom": "3–4 years, depending on programme",
+            "BE": "4 years",
+            "BTech": "4 years"
+        },
+        "additional_learning_time": "Preparation time varies widely; recruitment examinations are competitive and there is no guaranteed selection timeline.",
+        "demand_level": "Competitive",
+        "demand_note": "Vacancies and selection depend on government notifications, examination rules and available posts; selection is not guaranteed.",
+        "job_responsibilities": [
+            "Implement public policies",
+            "Coordinate public services",
+            "Review administrative information",
+            "Support programme delivery",
+            "Address citizen grievances through official processes"
+        ],
+        "career_progression": [
+            "Probationary Officer",
+            "Assistant or Sub-Divisional Role",
+            "District or Department-Level Officer",
+            "Senior Administrative Officer",
+            "Senior Policy or Department Leadership"
+        ],
+        "certifications": [
+            "Official UPSC or relevant State Public Service Commission syllabus",
+            "Public administration and governance courses",
+            "Ethics and essay preparation resources"
+        ],
+        "practical_projects": [
+            "Prepare a local civic-issue report",
+            "Create a summary of a public welfare scheme",
+            "Draft a mock policy brief for a classroom project"
+        ],
+        "practical_experience": [
+            "Use official examination notifications",
+            "Build consistent general-studies knowledge",
+            "Understand public service ethics and constitutional responsibilities"
+        ],
+        "example_employers": [
+            "Union and State government departments",
+            "District administration",
+            "Public sector institutions",
+            "Government commissions"
+        ]
+    },
+    {
+        "career_id": "C029",
+        "career_name": "Biotechnologist",
+        "category": "Science & Environment",
+        "description": "Uses biology and technology to develop or improve products and processes in healthcare, agriculture, industry and research.",
+        "interests": [
+            "Science/Research",
+            "Healthcare",
+            "Agriculture/Environment"
+        ],
+        "required_skills": [
+            "Mathematics",
+            "Reading and Research",
+            "Critical Thinking",
+            "Data Analysis",
+            "Problem Solving",
+            "Teamwork"
+        ],
+        "education_paths": [
+            "BSc Biotechnology",
+            "BTech Biotechnology",
+            "BSc Microbiology",
+            "MSc Biotechnology",
+            "MTech Biotechnology"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Cell biology and genetics",
+            "Biochemistry and microbiology",
+            "Laboratory methods",
+            "Bioprocess fundamentals",
+            "Bioinformatics basics"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–9",
+            "experienced": "9–20+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BSc Biotechnology": "3–4 years, depending on programme",
+            "BTech Biotechnology": "4 years",
+            "BSc Microbiology": "3–4 years, depending on programme",
+            "MSc Biotechnology": "Usually 2 years",
+            "MTech Biotechnology": "Usually 2 years"
+        },
+        "additional_learning_time": "6–12 months for introductory laboratory, data and research skills alongside formal study.",
+        "demand_level": "Growing",
+        "demand_note": "Biotechnology supports research, pharmaceuticals, agriculture and industrial applications; many research roles require postgraduate qualifications.",
+        "job_responsibilities": [
+            "Assist with laboratory experiments",
+            "Prepare and analyse samples",
+            "Record experimental results",
+            "Follow laboratory protocols",
+            "Support research and product development"
+        ],
+        "career_progression": [
+            "Laboratory Trainee",
+            "Research Assistant",
+            "Biotechnologist",
+            "Senior Research Associate",
+            "Research or Lab Manager"
+        ],
+        "certifications": [
+            "Good laboratory practice courses",
+            "Bioinformatics fundamentals",
+            "Laboratory safety training"
+        ],
+        "practical_projects": [
+            "Create a biotechnology concept poster",
+            "Analyse a public biology dataset",
+            "Prepare a supervised fermentation-process model"
+        ],
+        "practical_experience": [
+            "Complete supervised laboratory practicals",
+            "Follow biosafety and research ethics",
+            "Seek research exposure through recognised institutions"
+        ],
+        "example_employers": [
+            "Biocon",
+            "Serum Institute of India",
+            "Bharat Biotech",
+            "Research laboratories",
+            "Agricultural biotechnology organisations"
+        ]
+    },
+    {
+        "career_id": "C030",
+        "career_name": "Environmental Scientist",
+        "category": "Science & Environment",
+        "description": "Studies environmental systems and uses scientific evidence to understand pollution, ecosystems and sustainability challenges.",
+        "interests": [
+            "Agriculture/Environment",
+            "Science/Research",
+            "Engineering/Construction",
+            "Social Work"
+        ],
+        "required_skills": [
+            "Reading and Research",
+            "Mathematics",
+            "Data Analysis",
+            "Critical Thinking",
+            "Communication",
+            "Problem Solving"
+        ],
+        "education_paths": [
+            "BSc Environmental Science",
+            "BSc Geography",
+            "BSc Chemistry",
+            "MSc Environmental Science",
+            "MTech Environmental Engineering"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Ecology and biodiversity",
+            "Environmental chemistry",
+            "Sampling and monitoring principles",
+            "GIS and data analysis",
+            "Environmental policy"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–9",
+            "experienced": "9–20+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BSc Environmental Science": "3–4 years, depending on programme",
+            "BSc Geography": "3–4 years, depending on programme",
+            "BSc Chemistry": "3–4 years, depending on programme",
+            "MSc Environmental Science": "Usually 2 years",
+            "MTech Environmental Engineering": "Usually 2 years"
+        },
+        "additional_learning_time": "6–12 months for GIS basics, data analysis and supervised field-study methods.",
+        "demand_level": "Growing",
+        "demand_note": "Environmental assessment, conservation and sustainability work create opportunities, with requirements varying by sector and location.",
+        "job_responsibilities": [
+            "Collect environmental observations",
+            "Analyse samples or datasets",
+            "Prepare environmental reports",
+            "Support conservation projects",
+            "Review environmental compliance information"
+        ],
+        "career_progression": [
+            "Field Assistant",
+            "Environmental Analyst",
+            "Environmental Scientist",
+            "Project or Assessment Lead",
+            "Environmental Consultant"
+        ],
+        "certifications": [
+            "GIS fundamentals courses",
+            "Environmental monitoring courses",
+            "Environmental management learning"
+        ],
+        "practical_projects": [
+            "Map local green spaces using public GIS data",
+            "Prepare a waste audit for a sample campus",
+            "Analyse publicly available air-quality data"
+        ],
+        "practical_experience": [
+            "Join supervised field surveys",
+            "Follow fieldwork and sample-handling safety",
+            "Use reliable environmental datasets"
+        ],
+        "example_employers": [
+            "Environmental consultancies",
+            "Pollution control organisations",
+            "Research institutes",
+            "Government environment departments",
+            "Conservation organisations"
+        ]
+    },
+    {
+        "career_id": "C031",
+        "career_name": "Hotel Manager",
+        "category": "Hospitality & Tourism",
+        "description": "Oversees hotel operations, guest services, staff coordination and service quality.",
+        "interests": [
+            "Travel/Hospitality",
+            "Business",
+            "Media/Communication"
+        ],
+        "required_skills": [
+            "Communication",
+            "Leadership",
+            "Teamwork",
+            "Customer Service",
+            "Problem Solving",
+            "Planning"
+        ],
+        "education_paths": [
+            "BHM",
+            "BSc Hospitality Studies",
+            "BA Hotel Management",
+            "Diploma in Hotel Management",
+            "MBA Hospitality"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Arts/Humanities",
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Hospitality operations",
+            "Front office and guest relations",
+            "Food and beverage service",
+            "Housekeeping coordination",
+            "Revenue and staff management"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2–4",
+            "mid_level": "3.5–7",
+            "experienced": "7–16+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BHM": "Usually 3–4 years, depending on programme",
+            "BSc Hospitality Studies": "3–4 years, depending on programme",
+            "BA Hotel Management": "3–4 years, depending on programme",
+            "Diploma in Hotel Management": "Duration varies by institution",
+            "MBA Hospitality": "Usually 2 years"
+        },
+        "additional_learning_time": "Practical service training and supervised hotel experience are important throughout formal study.",
+        "demand_level": "Steady",
+        "demand_note": "Hotels and hospitality businesses recruit across operations and guest services; tourism cycles and location affect openings.",
+        "job_responsibilities": [
+            "Coordinate daily hotel operations",
+            "Support guest satisfaction",
+            "Manage staff schedules",
+            "Monitor service standards",
+            "Review operating costs"
+        ],
+        "career_progression": [
+            "Hotel Operations Trainee",
+            "Front Office or Department Supervisor",
+            "Hotel Manager",
+            "General Manager",
+            "Regional Operations Manager"
+        ],
+        "certifications": [
+            "Food safety training",
+            "Hospitality operations courses",
+            "Customer service and revenue management courses"
+        ],
+        "practical_projects": [
+            "Create a sample guest feedback form",
+            "Prepare a hotel check-in process map",
+            "Develop a basic event or occupancy plan"
+        ],
+        "practical_experience": [
+            "Complete supervised hospitality placements",
+            "Practise professional guest communication",
+            "Follow food, fire and workplace safety rules"
+        ],
+        "example_employers": [
+            "Taj Hotels",
+            "ITC Hotels",
+            "Marriott",
+            "Hyatt",
+            "Accor"
+        ]
+    },
+    {
+        "career_id": "C032",
+        "career_name": "Travel Consultant",
+        "category": "Hospitality & Tourism",
+        "description": "Helps customers plan trips by researching destinations, transport, accommodation and travel requirements.",
+        "interests": [
+            "Travel/Hospitality",
+            "Media/Communication",
+            "Business",
+            "Writing/Literature"
+        ],
+        "required_skills": [
+            "Communication",
+            "Customer Service",
+            "Planning",
+            "Reading and Research",
+            "Problem Solving",
+            "Computer Basics"
+        ],
+        "education_paths": [
+            "BBA Tourism",
+            "BA Tourism Studies",
+            "BSc Hospitality and Tourism",
+            "Diploma in Travel and Tourism"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Arts/Humanities",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Destination knowledge",
+            "Itinerary planning",
+            "Reservation systems",
+            "Customer service",
+            "Travel documentation basics"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2–4",
+            "mid_level": "3–6",
+            "experienced": "6–12+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BBA Tourism": "3–4 years, depending on programme",
+            "BA Tourism Studies": "3–4 years, depending on programme",
+            "BSc Hospitality and Tourism": "3–4 years, depending on programme",
+            "Diploma in Travel and Tourism": "Duration varies by institution"
+        },
+        "additional_learning_time": "3–6 months for introductory itinerary planning, booking-system concepts and destination research.",
+        "demand_level": "Moderate to Growing",
+        "demand_note": "Travel agencies and online platforms need customer and itinerary support; demand varies with tourism activity and business models.",
+        "job_responsibilities": [
+            "Understand customer travel needs",
+            "Research destinations and routes",
+            "Prepare itineraries and quotations",
+            "Explain booking conditions",
+            "Support customers with travel changes"
+        ],
+        "career_progression": [
+            "Travel Operations Assistant",
+            "Travel Consultant",
+            "Senior Travel Consultant",
+            "Travel Team Lead",
+            "Agency or Operations Manager"
+        ],
+        "certifications": [
+            "Travel and tourism operations courses",
+            "Customer service courses",
+            "Destination management learning"
+        ],
+        "practical_projects": [
+            "Prepare a sample three-day itinerary",
+            "Create a destination comparison guide",
+            "Build a travel budget worksheet"
+        ],
+        "practical_experience": [
+            "Use official travel advisories",
+            "Practise clear communication about booking conditions",
+            "Seek supervised experience with a travel organisation"
+        ],
+        "example_employers": [
+            "Thomas Cook India",
+            "MakeMyTrip",
+            "Yatra",
+            "Travel agencies",
+            "Tour operators"
+        ]
+    },
+    {
+        "career_id": "C033",
+        "career_name": "Agricultural Scientist",
+        "category": "Agriculture",
+        "description": "Studies crops, soil, plants, pests and farming systems to improve agricultural knowledge and practices.",
+        "interests": [
+            "Agriculture/Environment",
+            "Science/Research",
+            "Data Science"
+        ],
+        "required_skills": [
+            "Mathematics",
+            "Reading and Research",
+            "Data Analysis",
+            "Problem Solving",
+            "Communication",
+            "Teamwork"
+        ],
+        "education_paths": [
+            "BSc Agriculture",
+            "BSc Horticulture",
+            "BSc Forestry",
+            "MSc Agriculture",
+            "PhD Agriculture"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Crop science",
+            "Soil science",
+            "Plant biology",
+            "Agricultural research methods",
+            "Field data analysis"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–9",
+            "experienced": "9–20+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BSc Agriculture": "Usually 4 years",
+            "BSc Horticulture": "Usually 4 years",
+            "BSc Forestry": "Usually 4 years",
+            "MSc Agriculture": "Usually 2 years",
+            "PhD Agriculture": "Often 3 years or more, depending on programme"
+        },
+        "additional_learning_time": "Field and laboratory practice are developed through formal study; research specialisations require further training.",
+        "demand_level": "Steady",
+        "demand_note": "Agricultural research and extension support food production and sustainability; vacancies depend on institutions and public recruitment.",
+        "job_responsibilities": [
+            "Conduct crop and soil studies",
+            "Collect field observations",
+            "Analyse agricultural data",
+            "Support trials and experiments",
+            "Share research findings"
+        ],
+        "career_progression": [
+            "Field Research Assistant",
+            "Agricultural Scientist",
+            "Senior Scientist",
+            "Research Programme Lead",
+            "Principal Scientist"
+        ],
+        "certifications": [
+            "Soil testing and crop science courses",
+            "GIS for agriculture",
+            "Agricultural extension learning"
+        ],
+        "practical_projects": [
+            "Compare soil data from public sources",
+            "Prepare a crop-growth observation journal",
+            "Create a water-conservation awareness plan"
+        ],
+        "practical_experience": [
+            "Complete supervised fieldwork",
+            "Follow safe sample collection methods",
+            "Use locally appropriate agricultural guidance"
+        ],
+        "example_employers": [
+            "ICAR institutes",
+            "State agricultural universities",
+            "Agricultural research centres",
+            "Seed companies",
+            "Government agriculture departments"
+        ]
+    },
+    {
+        "career_id": "C034",
+        "career_name": "Agribusiness Manager",
+        "category": "Agriculture",
+        "description": "Manages business activities connected to agricultural products, supply chains, services and markets.",
+        "interests": [
+            "Agriculture/Environment",
+            "Business",
+            "Sales/Marketing",
+            "Banking/Finance"
+        ],
+        "required_skills": [
+            "Communication",
+            "Planning",
+            "Leadership",
+            "Mathematics",
+            "Data Analysis",
+            "Problem Solving"
+        ],
+        "education_paths": [
+            "BSc Agriculture",
+            "BBA Agribusiness",
+            "BCom",
+            "MBA Agribusiness"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Science"
+        ],
+        "learning_direction": [
+            "Agricultural value chains",
+            "Business management",
+            "Supply chain fundamentals",
+            "Rural marketing",
+            "Finance and data analysis"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–9",
+            "experienced": "9–18+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BSc Agriculture": "Usually 4 years",
+            "BBA Agribusiness": "3–4 years, depending on programme",
+            "BCom": "3–4 years, depending on programme",
+            "MBA Agribusiness": "Usually 2 years"
+        },
+        "additional_learning_time": "4–8 months for introductory supply-chain, market and business analysis skills.",
+        "demand_level": "Growing",
+        "demand_note": "Agricultural processing, distribution and services create business roles; opportunities vary by region and commodity.",
+        "job_responsibilities": [
+            "Coordinate agricultural procurement",
+            "Review supply and market information",
+            "Support sales and distribution",
+            "Manage business relationships",
+            "Track operational performance"
+        ],
+        "career_progression": [
+            "Agribusiness Trainee",
+            "Operations or Sales Executive",
+            "Agribusiness Manager",
+            "Regional Business Manager",
+            "Business Head"
+        ],
+        "certifications": [
+            "Supply chain management courses",
+            "Agricultural marketing courses",
+            "Business analytics fundamentals"
+        ],
+        "practical_projects": [
+            "Map a local crop supply chain",
+            "Prepare a sample farm-product marketing plan",
+            "Create a basic procurement cost sheet"
+        ],
+        "practical_experience": [
+            "Conduct supervised market research",
+            "Engage with farmer or community groups respectfully",
+            "Use current local market information"
+        ],
+        "example_employers": [
+            "ITC Agri Business",
+            "National agricultural cooperatives",
+            "Food processing companies",
+            "Agri-tech companies",
+            "Commodity supply organisations"
+        ]
+    },
+    {
+        "career_id": "C035",
+        "career_name": "Sports Coach",
+        "category": "Sports & Fitness",
+        "description": "Trains athletes or teams, plans practice sessions and supports skill development and sports performance.",
+        "interests": [
+            "Sports",
+            "Teaching",
+            "Psychology/Human Behaviour"
+        ],
+        "required_skills": [
+            "Communication",
+            "Leadership",
+            "Teamwork",
+            "Planning",
+            "Decision Making",
+            "Public Speaking"
+        ],
+        "education_paths": [
+            "Bachelor of Physical Education",
+            "BSc Sports Science",
+            "Diploma in Coaching",
+            "MSc Sports Science"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Arts/Humanities",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Sport-specific technique",
+            "Training principles",
+            "Sports psychology basics",
+            "Injury prevention awareness",
+            "Coaching ethics"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2–4",
+            "mid_level": "3–7",
+            "experienced": "7–14+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "Bachelor of Physical Education": "Usually 3–4 years, depending on programme",
+            "BSc Sports Science": "3–4 years, depending on programme",
+            "Diploma in Coaching": "Duration varies by sport and institution",
+            "MSc Sports Science": "Usually 2 years"
+        },
+        "additional_learning_time": "Sport-specific coaching qualifications and supervised practice are important; requirements vary by sport and level.",
+        "demand_level": "Steady",
+        "demand_note": "Schools, clubs and academies need coaches, with opportunities depending on sport, location and recognised credentials.",
+        "job_responsibilities": [
+            "Plan training sessions",
+            "Teach sport-specific skills",
+            "Observe team performance",
+            "Encourage fair play",
+            "Communicate progress to athletes"
+        ],
+        "career_progression": [
+            "Assistant Coach",
+            "Sports Coach",
+            "Senior Coach",
+            "Head Coach",
+            "Academy Director"
+        ],
+        "certifications": [
+            "Recognised sport federation coaching courses",
+            "First aid and safeguarding training",
+            "Sports science fundamentals"
+        ],
+        "practical_projects": [
+            "Prepare a safe beginner practice plan",
+            "Create a sports skill progress chart",
+            "Develop a fair-play workshop"
+        ],
+        "practical_experience": [
+            "Assist under a qualified coach",
+            "Follow safeguarding and injury-prevention guidance",
+            "Check sport federation qualification requirements"
+        ],
+        "example_employers": [
+            "Sports academies",
+            "Schools and colleges",
+            "Sports clubs",
+            "State sports departments",
+            "Community programmes"
+        ]
+    },
+    {
+        "career_id": "C036",
+        "career_name": "Sports Manager",
+        "category": "Sports & Fitness",
+        "description": "Coordinates the business, events, facilities and administration of sports organisations and programmes.",
+        "interests": [
+            "Sports",
+            "Business",
+            "Media/Communication",
+            "Travel/Hospitality"
+        ],
+        "required_skills": [
+            "Communication",
+            "Leadership",
+            "Planning",
+            "Teamwork",
+            "Data Analysis",
+            "Decision Making"
+        ],
+        "education_paths": [
+            "BBA Sports Management",
+            "BA Sports Management",
+            "BSc Sports Science",
+            "MBA"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Arts/Humanities",
+            "Science"
+        ],
+        "learning_direction": [
+            "Sports administration",
+            "Event operations",
+            "Marketing and sponsorship",
+            "Budgeting",
+            "Facility and team coordination"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–8",
+            "experienced": "8–18+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BBA Sports Management": "3–4 years, depending on programme",
+            "BA Sports Management": "3–4 years, depending on programme",
+            "BSc Sports Science": "3–4 years, depending on programme",
+            "MBA": "Usually 2 years"
+        },
+        "additional_learning_time": "4–8 months for event coordination, sports marketing and basic budgeting practice.",
+        "demand_level": "Growing",
+        "demand_note": "Leagues, clubs, academies and event organisers need operational staff; roles vary with the size of the sports sector.",
+        "job_responsibilities": [
+            "Coordinate sports events",
+            "Manage schedules and facilities",
+            "Support sponsorship activities",
+            "Prepare budgets",
+            "Work with teams and organisers"
+        ],
+        "career_progression": [
+            "Sports Operations Assistant",
+            "Event Coordinator",
+            "Sports Manager",
+            "Operations Director",
+            "Sports Organisation Executive"
+        ],
+        "certifications": [
+            "Sports event management courses",
+            "Digital marketing courses",
+            "Project management fundamentals"
+        ],
+        "practical_projects": [
+            "Prepare a college sports event plan",
+            "Create a sample sponsorship proposal",
+            "Build a tournament schedule and budget"
+        ],
+        "practical_experience": [
+            "Volunteer in supervised sports events",
+            "Practise stakeholder communication",
+            "Follow event safety and safeguarding requirements"
+        ],
+        "example_employers": [
+            "Sports leagues",
+            "Sports academies",
+            "Event management companies",
+            "Sports clubs",
+            "Fitness organisations"
+        ]
+    },
+    {
+        "career_id": "C037",
+        "career_name": "Architect",
+        "category": "Engineering",
+        "description": "Plans and designs buildings and spaces while considering function, safety, accessibility and relevant regulations.",
+        "interests": [
+            "Architecture/Interior",
+            "Engineering/Construction",
+            "Arts/Drawing",
+            "Mathematics"
+        ],
+        "required_skills": [
+            "Creativity",
+            "Drawing",
+            "Mathematics",
+            "Problem Solving",
+            "Planning",
+            "Communication"
+        ],
+        "education_paths": [
+            "BArch",
+            "MArch"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Design fundamentals",
+            "Architectural drawing",
+            "Building materials",
+            "Structures and services",
+            "CAD and building regulations"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "4–9",
+            "experienced": "9–20+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BArch": "Usually 5 years including practical training components",
+            "MArch": "Usually 2 years"
+        },
+        "additional_learning_time": "Formal accredited architectural education, practical training and registration requirements apply.",
+        "demand_level": "Steady",
+        "demand_note": "Building and urban development create architectural work, with opportunities shaped by construction activity and design specialisation.",
+        "job_responsibilities": [
+            "Develop building concepts",
+            "Prepare drawings and models",
+            "Coordinate with engineers and clients",
+            "Consider building regulations",
+            "Revise designs based on project needs"
+        ],
+        "career_progression": [
+            "Architectural Intern",
+            "Junior Architect",
+            "Architect",
+            "Senior Architect or Project Lead",
+            "Principal Architect"
+        ],
+        "certifications": [
+            "CAD and BIM software courses",
+            "Sustainable design courses",
+            "Architectural visualisation learning"
+        ],
+        "practical_projects": [
+            "Design a small community space concept",
+            "Create a scale model of a simple structure",
+            "Prepare a climate-responsive design study"
+        ],
+        "practical_experience": [
+            "Build a design portfolio",
+            "Complete supervised studio and site work",
+            "Check Council of Architecture education and registration requirements"
+        ],
+        "example_employers": [
+            "Architecture firms",
+            "Urban design consultancies",
+            "Real estate developers",
+            "Government planning bodies",
+            "Construction companies"
+        ]
+    },
+    {
+        "career_id": "C038",
+        "career_name": "Psychologist",
+        "category": "Healthcare & Medicine",
+        "description": "Studies behaviour and mental processes and may provide assessment or support within the scope of their qualifications and professional rules.",
+        "interests": [
+            "Psychology/Human Behaviour",
+            "Healthcare",
+            "Teaching",
+            "Social Work"
+        ],
+        "required_skills": [
+            "Communication",
+            "Reading and Research",
+            "Critical Thinking",
+            "Empathy",
+            "Data Analysis",
+            "Writing"
+        ],
+        "education_paths": [
+            "BA Psychology",
+            "BSc Psychology",
+            "MA Psychology",
+            "MSc Psychology",
+            "MPhil or other recognised specialist pathway where applicable"
+        ],
+        "relevant_streams": [
+            "Arts/Humanities",
+            "Science"
+        ],
+        "learning_direction": [
+            "Psychology foundations",
+            "Research methods and statistics",
+            "Developmental and social psychology",
+            "Ethics and confidentiality",
+            "Supervised specialist training"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–5",
+            "mid_level": "4–9",
+            "experienced": "9–20+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BA Psychology": "3–4 years, depending on programme",
+            "BSc Psychology": "3–4 years, depending on programme",
+            "MA Psychology": "Usually 2 years",
+            "MSc Psychology": "Usually 2 years",
+            "Specialist pathways": "Requirements and duration depend on the regulated role and current rules"
+        },
+        "additional_learning_time": "Formal postgraduate study and supervised training may be required for specialist or clinical practice; check current regulations.",
+        "demand_level": "Growing",
+        "demand_note": "Psychology is used in education, research, organisations and health settings; protected titles and clinical roles have specific requirements.",
+        "job_responsibilities": [
+            "Conduct research or assessments within competence",
+            "Explain psychological concepts",
+            "Maintain confidential records",
+            "Support educational or organisational programmes",
+            "Refer people to qualified services when needed"
+        ],
+        "career_progression": [
+            "Research Assistant",
+            "Psychology Graduate Trainee",
+            "Psychologist in an eligible setting",
+            "Senior Specialist",
+            "Programme or Research Lead"
+        ],
+        "certifications": [
+            "Research methods courses",
+            "Ethics and safeguarding training",
+            "Recognised specialist training for intended practice"
+        ],
+        "practical_projects": [
+            "Prepare a psychology research poster",
+            "Analyse an anonymous classroom survey",
+            "Create a study guide on memory and learning"
+        ],
+        "practical_experience": [
+            "Gain supervised academic or field experience",
+            "Respect confidentiality and informed consent",
+            "Check current qualification and registration requirements before practice"
+        ],
+        "example_employers": [
+            "Universities",
+            "Schools and education organisations",
+            "Research institutes",
+            "Human resource departments",
+            "Eligible health and counselling services"
+        ]
+    },
+    {
+        "career_id": "C039",
+        "career_name": "Social Worker",
+        "category": "Law & Public Services",
+        "description": "Works with individuals and communities to improve wellbeing, access services and address social challenges.",
+        "interests": [
+            "Social Work",
+            "Healthcare",
+            "Psychology/Human Behaviour",
+            "Law/Government",
+            "Teaching"
+        ],
+        "required_skills": [
+            "Communication",
+            "Empathy",
+            "Reading and Research",
+            "Problem Solving",
+            "Teamwork",
+            "Planning"
+        ],
+        "education_paths": [
+            "BSW",
+            "BA Social Work",
+            "MSW"
+        ],
+        "relevant_streams": [
+            "Arts/Humanities",
+            "Science",
+            "Commerce"
+        ],
+        "learning_direction": [
+            "Social work foundations",
+            "Community development",
+            "Case documentation",
+            "Social policy",
+            "Ethics and safeguarding"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2.5–4",
+            "mid_level": "3.5–7",
+            "experienced": "7–14+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BSW": "Usually 3–4 years, depending on programme",
+            "BA Social Work": "3–4 years, depending on programme",
+            "MSW": "Usually 2 years"
+        },
+        "additional_learning_time": "Fieldwork and supervised community practice are important parts of professional preparation.",
+        "demand_level": "Steady",
+        "demand_note": "Government programmes and non-profit organisations work with social workers; vacancies and specialisations vary by region.",
+        "job_responsibilities": [
+            "Assess community needs",
+            "Connect people with support services",
+            "Coordinate outreach activities",
+            "Maintain case records",
+            "Support programme evaluation"
+        ],
+        "career_progression": [
+            "Community Outreach Assistant",
+            "Social Work Associate",
+            "Social Worker",
+            "Programme Coordinator",
+            "NGO or Community Services Manager"
+        ],
+        "certifications": [
+            "Community development courses",
+            "Child safeguarding training",
+            "Monitoring and evaluation fundamentals"
+        ],
+        "practical_projects": [
+            "Prepare a community resource directory",
+            "Design an awareness session on a local issue",
+            "Create a sample programme evaluation form"
+        ],
+        "practical_experience": [
+            "Complete supervised field placements",
+            "Protect privacy and dignity",
+            "Follow safeguarding and referral procedures"
+        ],
+        "example_employers": [
+            "NGOs",
+            "Hospitals",
+            "Community development organisations",
+            "Government welfare departments",
+            "Schools"
+        ]
+    },
+    {
+        "career_id": "C040",
+        "career_name": "Nurse",
+        "category": "Healthcare & Medicine",
+        "description": "Provides patient care, monitors health conditions and works with healthcare teams after completing recognised nursing education and registration.",
+        "interests": [
+            "Healthcare",
+            "Science/Research",
+            "Social Work"
+        ],
+        "required_skills": [
+            "Communication",
+            "Teamwork",
+            "Attention to Detail",
+            "Decision Making",
+            "Planning",
+            "Critical Thinking"
+        ],
+        "education_paths": [
+            "ANM",
+            "GNM",
+            "BSc Nursing",
+            "Post Basic BSc Nursing",
+            "MSc Nursing"
+        ],
+        "relevant_streams": [
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Human anatomy and physiology",
+            "Nursing fundamentals",
+            "Patient communication",
+            "Clinical procedures",
+            "Professional ethics and safety"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2–4",
+            "mid_level": "3.5–7",
+            "experienced": "7–15+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "ANM": "Usually 2 years, subject to current rules",
+            "GNM": "Usually 3 years, subject to current rules",
+            "BSc Nursing": "Usually 4 years",
+            "Post Basic BSc Nursing": "Usually 2 years",
+            "MSc Nursing": "Usually 2 years"
+        },
+        "additional_learning_time": "Recognised nursing education, clinical placements and registration are essential; additional specialisation requires further training.",
+        "demand_level": "Steady",
+        "demand_note": "Hospitals and community health services require qualified nurses; eligibility and registration rules apply.",
+        "job_responsibilities": [
+            "Monitor patients under clinical protocols",
+            "Record observations",
+            "Assist with care plans",
+            "Educate patients and families",
+            "Coordinate with healthcare professionals"
+        ],
+        "career_progression": [
+            "Nursing Student",
+            "Staff Nurse",
+            "Senior Staff Nurse",
+            "Nurse Educator or Specialist",
+            "Nursing Supervisor"
+        ],
+        "certifications": [
+            "Recognised nursing qualification and registration",
+            "Basic life support training",
+            "Specialist nursing education where relevant"
+        ],
+        "practical_projects": [
+            "Create a patient-safety awareness poster",
+            "Prepare a hand-hygiene education chart",
+            "Develop a mock nursing documentation exercise"
+        ],
+        "practical_experience": [
+            "Complete supervised clinical placements",
+            "Follow patient privacy and infection-control rules",
+            "Check current nursing council requirements"
+        ],
+        "example_employers": [
+            "Government hospitals",
+            "Private hospitals",
+            "Community health centres",
+            "Medical colleges",
+            "Public health organisations"
+        ]
+    },
+    {
+        "career_id": "C041",
+        "career_name": "Veterinarian",
+        "category": "Healthcare & Medicine",
+        "description": "Diagnoses and treats animal health conditions and supports animal welfare, public health and livestock care.",
+        "interests": [
+            "Healthcare",
+            "Science/Research",
+            "Agriculture/Environment"
+        ],
+        "required_skills": [
+            "Science",
+            "Communication",
+            "Problem Solving",
+            "Critical Thinking",
+            "Teamwork",
+            "Decision Making"
+        ],
+        "education_paths": [
+            "BVSc & AH",
+            "MVSc"
+        ],
+        "relevant_streams": [
+            "Science"
+        ],
+        "learning_direction": [
+            "Animal biology and anatomy",
+            "Veterinary pathology",
+            "Animal nutrition",
+            "Clinical veterinary practice",
+            "Animal welfare and public health"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "3–6",
+            "mid_level": "5–10",
+            "experienced": "10–22+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BVSc & AH": "Usually 5.5 years including internship",
+            "MVSc": "Usually 2 years after BVSc & AH"
+        },
+        "additional_learning_time": "Formal veterinary education and supervised clinical training are required; registration rules apply.",
+        "demand_level": "Steady",
+        "demand_note": "Animal hospitals, livestock services and public health programmes need qualified veterinarians; opportunities vary by region.",
+        "job_responsibilities": [
+            "Examine animals",
+            "Diagnose and treat conditions",
+            "Advise on animal welfare",
+            "Support vaccination and preventive care",
+            "Maintain clinical records"
+        ],
+        "career_progression": [
+            "Veterinary Intern",
+            "Veterinary Officer",
+            "Veterinarian",
+            "Senior Veterinary Specialist",
+            "Hospital or Practice Lead"
+        ],
+        "certifications": [
+            "Recognised veterinary qualification and registration",
+            "Animal welfare and handling courses",
+            "Veterinary public health learning"
+        ],
+        "practical_projects": [
+            "Prepare an animal welfare awareness guide",
+            "Create a livestock health record template",
+            "Develop a supervised animal nutrition information chart"
+        ],
+        "practical_experience": [
+            "Complete supervised clinical placements",
+            "Follow animal handling and biosafety procedures",
+            "Check current veterinary council requirements"
+        ],
+        "example_employers": [
+            "Veterinary hospitals",
+            "Animal clinics",
+            "Government animal husbandry departments",
+            "Dairy and livestock organisations",
+            "Animal welfare organisations"
+        ]
+    },
+    {
+        "career_id": "C042",
+        "career_name": "Chef",
+        "category": "Hospitality & Tourism",
+        "description": "Plans and prepares food, develops menus and coordinates kitchen operations while following food safety standards.",
+        "interests": [
+            "Travel/Hospitality",
+            "Arts/Drawing",
+            "Business",
+            "Agriculture/Environment"
+        ],
+        "required_skills": [
+            "Creativity",
+            "Planning",
+            "Teamwork",
+            "Time Management",
+            "Communication",
+            "Attention to Detail"
+        ],
+        "education_paths": [
+            "Diploma in Culinary Arts",
+            "Diploma in Hotel Management",
+            "BSc Hospitality Studies",
+            "Certificate in Professional Cookery"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Arts/Humanities",
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Food preparation",
+            "Cooking methods",
+            "Menu planning",
+            "Kitchen operations",
+            "Food hygiene and cost control"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2–4",
+            "mid_level": "3–6",
+            "experienced": "6–14+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "Diploma in Culinary Arts": "Duration varies by institution",
+            "Diploma in Hotel Management": "Duration varies by institution",
+            "BSc Hospitality Studies": "3–4 years, depending on programme",
+            "Certificate in Professional Cookery": "Duration varies by institution"
+        },
+        "additional_learning_time": "Practical kitchen training and supervised experience are essential; skill development continues through practice.",
+        "demand_level": "Steady",
+        "demand_note": "Hotels, restaurants, catering and food businesses employ chefs; opportunities depend on experience and location.",
+        "job_responsibilities": [
+            "Prepare dishes",
+            "Plan menus",
+            "Maintain food quality",
+            "Coordinate kitchen staff",
+            "Follow hygiene and inventory procedures"
+        ],
+        "career_progression": [
+            "Commis Chef",
+            "Chef de Partie",
+            "Sous Chef",
+            "Head Chef",
+            "Executive Chef"
+        ],
+        "certifications": [
+            "Food safety and hygiene training",
+            "Culinary technique courses",
+            "Menu planning and kitchen cost courses"
+        ],
+        "practical_projects": [
+            "Prepare a balanced sample menu",
+            "Calculate ingredient costs for a recipe",
+            "Create a kitchen hygiene checklist"
+        ],
+        "practical_experience": [
+            "Practise in supervised kitchens",
+            "Follow food safety and allergy procedures",
+            "Build a portfolio of original dishes"
+        ],
+        "example_employers": [
+            "Hotels",
+            "Restaurants",
+            "Catering companies",
+            "Resorts",
+            "Food service businesses"
+        ]
+    },
+    {
+        "career_id": "C043",
+        "career_name": "Event Manager",
+        "category": "Hospitality & Tourism",
+        "description": "Plans and coordinates events by managing schedules, venues, suppliers, budgets and attendee experience.",
+        "interests": [
+            "Travel/Hospitality",
+            "Business",
+            "Media/Communication",
+            "Arts/Drawing"
+        ],
+        "required_skills": [
+            "Communication",
+            "Planning",
+            "Leadership",
+            "Teamwork",
+            "Creativity",
+            "Problem Solving"
+        ],
+        "education_paths": [
+            "BBA Event Management",
+            "BA Event Management",
+            "BMS",
+            "Diploma in Event Management"
+        ],
+        "relevant_streams": [
+            "Commerce",
+            "Arts/Humanities",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Event planning",
+            "Budgeting",
+            "Venue and supplier coordination",
+            "Marketing and registration",
+            "Risk and contingency planning"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2–4",
+            "mid_level": "3–7",
+            "experienced": "7–15+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BBA Event Management": "3–4 years, depending on programme",
+            "BA Event Management": "3–4 years, depending on programme",
+            "BMS": "3–4 years, depending on programme",
+            "Diploma in Event Management": "Duration varies by institution"
+        },
+        "additional_learning_time": "3–6 months for introductory event planning, budgeting and supplier coordination practice.",
+        "demand_level": "Moderate to Growing",
+        "demand_note": "Corporate, cultural, educational and social events create opportunities; work may be project-based and seasonal.",
+        "job_responsibilities": [
+            "Plan event schedules",
+            "Coordinate venues and suppliers",
+            "Prepare budgets",
+            "Manage registrations",
+            "Review event logistics and safety"
+        ],
+        "career_progression": [
+            "Event Assistant",
+            "Event Coordinator",
+            "Event Manager",
+            "Senior Event Manager",
+            "Events Director"
+        ],
+        "certifications": [
+            "Event planning courses",
+            "Project management fundamentals",
+            "Digital event marketing courses"
+        ],
+        "practical_projects": [
+            "Prepare a college seminar plan",
+            "Create an event budget worksheet",
+            "Build a risk and contingency checklist for a sample event"
+        ],
+        "practical_experience": [
+            "Volunteer in supervised campus events",
+            "Practise supplier and attendee communication",
+            "Follow venue safety and accessibility requirements"
+        ],
+        "example_employers": [
+            "Event agencies",
+            "Hotels and convention centres",
+            "Corporate event teams",
+            "Exhibition organisers",
+            "Educational institutions"
+        ]
+    },
+    {
+        "career_id": "C044",
+        "career_name": "Photographer",
+        "category": "Arts, Design & Media",
+        "description": "Creates photographs for editorial, commercial, documentary, events and other visual communication needs.",
+        "interests": [
+            "Arts/Drawing",
+            "Media/Communication",
+            "Fashion/Design",
+            "Computers/Technology"
+        ],
+        "required_skills": [
+            "Photography",
+            "Creativity",
+            "Graphic Design",
+            "Communication",
+            "Time Management",
+            "Attention to Detail"
+        ],
+        "education_paths": [
+            "BA Photography",
+            "BFA Photography",
+            "BDes Visual Communication",
+            "Diploma in Photography"
+        ],
+        "relevant_streams": [
+            "Arts/Humanities",
+            "Commerce",
+            "Science",
+            "Vocational"
+        ],
+        "learning_direction": [
+            "Camera and lighting fundamentals",
+            "Composition and visual storytelling",
+            "Photo editing",
+            "Ethics and permissions",
+            "Portfolio development"
+        ],
+        "salary_india": {
+            "currency": "INR",
+            "unit": "LPA",
+            "fresher": "2–4",
+            "mid_level": "3–7",
+            "experienced": "7–16+",
+            "note": "Indicative annual salary ranges only; actual pay varies by location, employer, qualifications, specialisation and experience."
+        },
+        "education_duration": {
+            "BA Photography": "3–4 years, depending on programme",
+            "BFA Photography": "Usually 4 years",
+            "BDes Visual Communication": "Usually 4 years",
+            "Diploma in Photography": "Duration varies by institution"
+        },
+        "additional_learning_time": "4–8 months to learn camera basics, editing and portfolio development through regular practice.",
+        "demand_level": "Moderate",
+        "demand_note": "Photography work spans events, media, products and commercial assignments; income can be project-based and variable.",
+        "job_responsibilities": [
+            "Plan photo assignments",
+            "Operate cameras and lighting",
+            "Select and edit images",
+            "Coordinate with clients or editors",
+            "Organise and deliver image files"
+        ],
+        "career_progression": [
+            "Photography Assistant",
+            "Photographer",
+            "Senior or Specialist Photographer",
+            "Photo Editor",
+            "Creative Director or Studio Owner"
+        ],
+        "certifications": [
+            "Photography fundamentals courses",
+            "Adobe photo editing courses",
+            "Lighting and studio practice courses"
+        ],
+        "practical_projects": [
+            "Create a themed photo essay",
+            "Prepare a product photography series",
+            "Build a photo-editing before-and-after portfolio"
+        ],
+        "practical_experience": [
+            "Practise with permission and respect privacy",
+            "Use properly licensed locations and materials",
+            "Build an original portfolio"
+        ],
+        "example_employers": [
+            "Media organisations",
+            "Advertising agencies",
+            "Photography studios",
+            "E-commerce companies",
+            "Event production businesses"
+        ]
+    }
+]

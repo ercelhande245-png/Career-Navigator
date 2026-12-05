@@ -1,0 +1,183 @@
+
+{
+  "Software Developer": {
+    "beginner": [
+      "Create a personal portfolio website using HTML and CSS.",
+      "Build a simple calculator using Python.",
+      "Create a student marks and grade calculator.",
+      "Develop a to-do list application.",
+      "Build a simple unit converter for temperature, length and weight."
+    ],
+    "intermediate": [
+      "Develop a student record management system with database storage.",
+      "Create a task management web application with user accounts.",
+      "Build a library management system with search and issue tracking."
+    ],
+    "advanced": [
+      "Develop a complete e-commerce application with product listings and order management.",
+      "Build a full-stack college management platform with separate student and administrator features."
+    ]
+  },
+  "Data Analyst": {
+    "beginner": [
+      "Analyse a sample student marks dataset using Excel.",
+      "Create a monthly personal expense summary.",
+      "Compare sales figures from a small sample dataset.",
+      "Create charts showing the weather patterns of a city.",
+      "Analyse a sample survey about students' favourite subjects."
+    ],
+    "intermediate": [
+      "Create an interactive sales dashboard using Power BI.",
+      "Analyse a public dataset using Python and Pandas.",
+      "Use SQL queries to explore a sample customer database."
+    ],
+    "advanced": [
+      "Develop an end-to-end business analytics dashboard using SQL and Power BI.",
+      "Analyse a large public dataset and prepare a complete data-driven report with recommendations."
+    ]
+  },
+  "Machine Learning Engineer": {
+    "beginner": [
+      "Explore a dataset using Python and Pandas.",
+      "Create a simple student marks prediction model using sample data.",
+      "Build a basic houseplant category classifier using a prepared dataset.",
+      "Create a simple movie recommendation list using predefined preferences.",
+      "Visualise patterns in a public weather dataset."
+    ],
+    "intermediate": [
+      "Build a machine learning model to predict sample product demand.",
+      "Create an image classification project using a prepared public dataset.",
+      "Develop a recommendation system using sample movie ratings."
+    ],
+    "advanced": [
+      "Build an end-to-end machine learning application with data preparation, model evaluation and a user interface.",
+      "Develop and compare multiple machine learning models for a clearly defined public dataset."
+    ]
+  },
+  "Cybersecurity Analyst": {
+    "beginner": [
+      "Create a personal device and software inventory checklist.",
+      "Prepare a strong password and account security awareness guide without recording real passwords.",
+      "Create a backup and data recovery planning checklist.",
+      "Design a cybersecurity awareness poster about suspicious messages and online privacy.",
+      "Review privacy and security settings on your own accounts and document recommended improvements."
+    ],
+    "intermediate": [
+      "Analyse provided sample security logs and identify unusual events.",
+      "Create a simulated incident response plan for a fictional organisation.",
+      "Build a defensive security checklist for a small office using fictional network information."
+    ],
+    "advanced": [
+      "Create a defensive security monitoring dashboard using synthetic log data.",
+      "Develop a complete cybersecurity risk assessment and response plan for a fictional organisation."
+    ]
+  },
+  "UI/UX Designer": {
+    "beginner": [
+      "Design a personal portfolio homepage.",
+      "Create a mobile login and registration screen in Figma.",
+      "Design a college timetable application interface.",
+      "Create a simple food ordering app home screen.",
+      "Redesign a basic digital form to make it easier to understand."
+    ],
+    "intermediate": [
+      "Create a complete mobile app prototype with multiple connected screens.",
+      "Conduct a small usability study and improve a website design based on feedback.",
+      "Design a student learning platform with a dashboard and course pages."
+    ],
+    "advanced": [
+      "Design a complete college management application with a consistent design system.",
+      "Create an end-to-end user experience case study, including research, wireframes, prototypes and usability findings."
+    ]
+  },
+  "Digital Marketing Specialist": {
+    "beginner": [
+      "Create a one-week social media content calendar for a fictional brand.",
+      "Design five promotional social media posts for a sample product.",
+      "Write a short blog article about a topic you know well.",
+      "Prepare a basic keyword list for a sample website.",
+      "Create a sample email newsletter for a fictional organisation."
+    ],
+    "intermediate": [
+      "Develop a complete social media campaign plan for a fictional business.",
+      "Prepare an SEO improvement plan for a sample website.",
+      "Analyse sample campaign engagement data and create a performance report."
+    ],
+    "advanced": [
+      "Develop a complete digital marketing strategy for a fictional business, including content, SEO and campaign measurement.",
+      "Create an integrated marketing campaign proposal with audience research, budget planning and performance indicators."
+    ]
+  },
+  "Business Analyst": {
+    "beginner": [
+      "Create a simple business process flowchart for a college library.",
+      "Prepare a requirements document for a fictional student attendance application.",
+      "Analyse a sample business problem and suggest possible improvements.",
+      "Create a customer feedback survey for a fictional shop.",
+      "Prepare a comparison table of two fictional business services."
+    ],
+    "intermediate": [
+      "Create a business requirements document for a college management system.",
+      "Map and analyse the process of handling orders in a fictional business.",
+      "Prepare a business case study using sample sales and customer data."
+    ],
+    "advanced": [
+      "Develop a complete business analysis proposal for improving a fictional organisation's operations.",
+      "Prepare an end-to-end case study containing stakeholder requirements, process maps, solution options and success measures."
+    ]
+  },
+  "Financial Analyst": {
+    "beginner": [
+      "Create a monthly budget using sample income and expenses.",
+      "Prepare a simple savings and expense tracking spreadsheet.",
+      "Compare the sample financial performance of two fictional companies.",
+      "Create a basic chart showing monthly revenue and expenses.",
+      "Calculate simple interest and compound interest using sample figures."
+    ],
+    "intermediate": [
+      "Prepare a financial ratio analysis using a public company's published financial statements.",
+      "Build an Excel dashboard for a fictional company's budget and expenses.",
+      "Create a basic financial forecast using clearly stated sample assumptions."
+    ],
+    "advanced": [
+      "Prepare a detailed financial analysis report using publicly available company information.",
+      "Develop an integrated budgeting and financial forecasting model for a fictional business."
+    ]
+  },
+  "Civil Engineer": {
+    "beginner": [
+      "Create a labelled drawing of a simple room layout.",
+      "Prepare a chart comparing common construction materials.",
+      "Calculate the area and volume of simple building components using sample dimensions.",
+      "Create a model of a small bridge using safe classroom materials.",
+      "Prepare a basic site observation report based on a supervised visit."
+    ],
+    "intermediate": [
+      "Create a small building layout drawing using suitable design software.",
+      "Prepare a sample quantity estimation and material list for a simple room.",
+      "Compare the properties of construction materials using published reference information."
+    ],
+    "advanced": [
+      "Develop a detailed academic building design project with drawings and a preliminary quantity estimate.",
+      "Prepare a civil engineering project report covering site observations, design considerations, materials and sustainability."
+    ]
+  },
+  "Teacher": {
+    "beginner": [
+      "Prepare a lesson plan for a topic you understand well.",
+      "Create a worksheet with questions and answers for school students.",
+      "Design a simple educational presentation.",
+      "Create flashcards for teaching important concepts.",
+      "Prepare a short quiz to check student understanding."
+    ],
+    "intermediate": [
+      "Develop a complete teaching module with lesson plans, activities and assessments.",
+      "Create an interactive digital learning resource for a school subject.",
+      "Design a student progress tracking sheet using sample academic data."
+    ],
+    "advanced": [
+      "Develop a complete subject-based learning programme with assessments and revision resources.",
+      "Create an educational project evaluating a teaching method using supervised classroom feedback and sample learning data."
+    ]
+  }
+}
